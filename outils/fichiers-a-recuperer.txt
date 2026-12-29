@@ -1,0 +1,46 @@
+# Fichiers que GitHub va chercher automatiquement et ajouter au site
+# (programme : outils/recuperer_fichiers.py, lancé par .github/workflows/recuperer-fichiers.yml).
+#
+# Une ligne par fichier :
+#   adresse-source   chemin-dans-le-site   [largeur maximale]   [rognage en bas, en %]   [rognage à gauche, en %]   [qualité JPEG]   [flou=zones]
+# - Si le chemin se termine par .pdf et que la source est une image (affiche), elle est convertie en PDF A4.
+#   Plusieurs images séparées par « | » (sans espace) donnent un PDF de plusieurs pages.
+#   Une image haute qui contient deux pages se coupe avec « #haut-bas », en % de sa hauteur :
+#   adresse#0-62|adresse#62-100 donne un PDF de deux pages.
+#   « ;masque=gauche-haut-droite-bas » (en % aussi) recouvre une zone, par exemple un nom de personne.
+# - Pour une photo .jpg : la troisième colonne donne la largeur maximale, la quatrième et la cinquième
+#   (facultatives) la part retirée en bas et à gauche de la photo, la sixième (facultative) la qualité JPEG
+#   (82 si rien n'est indiqué) et la septième (facultative) les zones à rendre illisibles, par exemple une
+#   plaque d'immatriculation : flou=gauche-haut-droite-bas, en % de la photo ; plusieurs zones séparées par « , ».
+# - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
+
+# ----- Photos (Wikimedia Commons) : Morio60, 2 août 2011, CC BY-SA 2.0 -----
+
+# Accueil : la mairie, la fontaine et l'église (plaques d'immatriculation et visages rendus illisibles)
+https://upload.wikimedia.org/wikipedia/commons/d/d7/Trizac_%28Cantal%29_-_7168281807.jpg  assets/images/place-de-la-mairie.jpg  1600  0  0  76  flou=22.7-82.1-25.7-84.8,54.6-69.8-56.4-71.3,43.9-66.5-44.5-67.8,45.7-67.6-46.4-68.8
+
+# Accueil et page Découvrir : le clocher et le porche de l'église Saint-Beauzire
+https://upload.wikimedia.org/wikipedia/commons/b/b9/Trizac_%28Cantal%29_-_L%27%C3%A9glise_Saint-Beauzire.jpg  assets/images/eglise-saint-beauzire.jpg  1600  0  0  76
+https://upload.wikimedia.org/wikipedia/commons/b/b9/Trizac_%28Cantal%29_-_L%27%C3%A9glise_Saint-Beauzire.jpg  assets/images/eglise-saint-beauzire-800.jpg  800
+
+# Accueil : une maison ancienne et la fontaine, place de la Mairie (plaques rendues illisibles)
+https://upload.wikimedia.org/wikipedia/commons/9/96/Trizac_%28Cantal%29_-_7168281027.jpg  assets/images/maison-et-fontaine.jpg  1600  0  0  76  flou=54.7-79.1-56.9-81.2,85.7-76.4-88.3-77.9
+
+# Page Découvrir : l'église, côté chevet, et la fontaine (plaque rendue illisible)
+https://upload.wikimedia.org/wikipedia/commons/4/42/Trizac_%28Cantal%29.jpg  assets/images/eglise-et-fontaine.jpg  1600  0  0  76  flou=54.3-70.8-56.4-72.7
+
+# Page Découvrir : les retables de l'église
+https://upload.wikimedia.org/wikipedia/commons/4/4f/Trizac_%28Cantal%29_-_L%27%C3%A9glise_Saint-Beauzire_-_7353495132.jpg  assets/images/retables-eglise.jpg  1200  0  0  78
+
+# ----- Avis de la mairie (Infos & Alertes) -----
+
+# 14 décembre 2026 : appel à candidature de la Safer
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/5039176146b1b9a10592bd3.98719032-1796971024.pdf  documents/infos-alertes/2026-12-14-safer-appel-a-candidature.pdf
+
+# ----- Affichage légal (site officiel actuel, trizac.fr) -----
+
+# 9 juin 2023 : arrêté AR_2023_26, poids lourds sur les pistes de montagne
+https://www.trizac.fr/userfile/fichier-telechargement/1686642924-Arrete-portant-interdiction-de-circulation-des-poids-lourds-de-plus-de-19-T-sur-les-pistes-de-montagnes.pdf  documents/affichage-legal/2023-06-13-arrete-poids-lourds-pistes-de-montagne.pdf
+
+# 22 mars 2023 : arrêté AR_2023_15, entretien et déneigement des trottoirs
+https://www.trizac.fr/userfile/fichier-telechargement/1679562099-arrete-entretien-trottoirs-et-deneigement_20230323_0001.pdf  documents/affichage-legal/2023-03-23-arrete-trottoirs-deneigement.pdf
