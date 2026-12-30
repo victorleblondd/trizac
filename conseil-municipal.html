@@ -1,0 +1,105 @@
+---
+title: "Le conseil municipal"
+permalink: /conseil-municipal/
+chapo: "Onze élus au service de la commune, élus le 15 mars 2026 pour six ans&nbsp;: le maire, ses trois adjoints et sept conseillers municipaux."
+description: "Le conseil municipal de Trizac : le maire Serge Arnal, les trois adjoints et les sept conseillers élus en mars 2026, les commissions, les séances du conseil et les groupements dont la commune est membre."
+---
+{%- assign e = site.data.elus -%}
+{%- assign m = site.data.mairie -%}
+<section class="bloc" aria-labelledby="titre-maire">
+  <h2 id="titre-maire" class="titre-decore">Le maire et les adjoints</h2>
+  <p class="bloc-intro">Le maire reçoit sur rendez-vous, au <a href="tel:{{ m.maire_telephone_lien }}">{{ m.maire_telephone }}</a> (appel ou SMS). Pour rencontrer un adjoint, adressez-vous au secrétariat de mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
+  <div class="grille-4">
+    <div class="panneau carte-elu">
+      <p class="fonction">{{ e.maire.fonction }}</p>
+      <h3 class="nom">{{ e.maire.nom }}</h3>
+      <p class="courriel"><a href="mailto:{{ e.maire.courriel }}">{{ e.maire.courriel | replace: "@", "@<wbr>" }}</a></p>
+    </div>
+    {%- for a in e.adjoints %}
+    <div class="panneau carte-elu">
+      <p class="fonction">{{ a.fonction | replace: "1er", "1<sup>er</sup>" | replace: "1re", "1<sup>re</sup>" | replace: "2e", "2<sup>e</sup>" | replace: "3e", "3<sup>e</sup>" }}</p>
+      <h3 class="nom">{{ a.nom }}</h3>
+      <p class="courriel"><a href="mailto:{{ a.courriel }}">{{ a.courriel | replace: "@", "@<wbr>" }}</a></p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<div class="grille-asymetrique bloc">
+  <div class="pile">
+    <section class="panneau" aria-labelledby="titre-conseillers">
+      <h2 id="titre-conseillers" class="h3-like">Les conseillers municipaux</h2>
+      <ul class="liste-noms">
+        {%- for c in e.conseillers %}
+        <li><a href="mailto:{{ c.courriel }}"><span class="visuellement-cache">Écrire à </span>{{ c.nom }}</a></li>
+        {%- endfor %}
+      </ul>
+      <p class="note">Le nom de chaque conseiller ouvre un courriel à son adresse de la mairie. {{ e.suppleante }} est conseillère suppléante. Les conseillers ont été élus le {{ e.election }}, dès le premier tour&nbsp;; le maire et les adjoints ont été élus par le conseil, le {{ e.installation }}.</p>
+    </section>
+    <section class="panneau" id="commissions" aria-labelledby="titre-commissions">
+      <h2 id="titre-commissions" class="h3-like">Les six commissions</h2>
+      <ul class="liste-simple">
+        {%- for c in e.commissions %}
+        <li>{{ c }}</li>
+        {%- endfor %}
+      </ul>
+      <p class="note">Un comité des usagers a aussi été créé le 29&nbsp;avril&nbsp;2026.</p>
+    </section>
+  </div>
+  <div class="pile">
+    <section class="panneau panneau--info" aria-labelledby="titre-publiques">
+      <h2 id="titre-publiques" class="h3-like">Des séances publiques</h2>
+      <p>Les séances du conseil municipal sont publiques. Elles se tiennent à la mairie, dans la salle du conseil.</p>
+      <p>{% include lien.html url="#seances" texte="Les dernières séances" %}</p>
+    </section>
+    <section class="panneau" aria-labelledby="titre-intercommunalite">
+      <h2 id="titre-intercommunalite" class="h3-like">Le Pays Gentiane</h2>
+      <p>Trizac fait partie de la communauté de communes du Pays Gentiane, qui réunit dix-sept communes autour de Riom-ès-Montagnes, son siège. {{ e.conseillers_communautaires }} y représentent la commune au conseil communautaire.</p>
+      <p>{% include lien.html url="#groupements" texte="Les groupements dont la commune est membre" %}</p>
+    </section>
+  </div>
+</div>
+
+<section class="bloc" id="seances" aria-labelledby="titre-seances">
+  <h2 id="titre-seances" class="titre-decore">Les séances du conseil</h2>
+  {%- if e.seances.size > 0 %}
+  <p class="bloc-intro">Les ordres du jour des dernières séances, de la plus récente à la plus ancienne.</p>
+  <div class="grille-2 liste-seances">
+    {%- for s in e.seances %}
+    <article class="panneau seance" id="seance-{{ s.date }}">
+      <p class="surtitre">Séance du conseil municipal</p>
+      <h3><time datetime="{{ s.date }}">{{ s.quand | replace: " h", "&nbsp;h" }}</time></h3>
+      <ul>
+        {%- for point in s.ordre_du_jour %}
+        <li>{% include typo.html texte=point %}</li>
+        {%- endfor %}
+      </ul>
+    </article>
+    {%- endfor %}
+  </div>
+  <p class="note bloc-suite">Les points qui concernent une situation individuelle ne sont pas repris ici. Les procès-verbaux mis en ligne par la mairie, jusqu'à celui du 17&nbsp;juillet&nbsp;2026, sont sur le <a href="{{ site.site_officiel_actuel }}/comptes-rendus-des-conseils">site actuel de la commune</a>&nbsp;; les autres se consultent à la mairie.</p>
+  {%- else %}
+  <div class="panneau">
+    <p>La date et l'ordre du jour des prochaines séances du conseil municipal seront publiés ici, dès leur annonce par la mairie.</p>
+    <p class="note">Toute personne peut demander communication des procès-verbaux du conseil municipal, des budgets et des comptes de la commune et des arrêtés municipaux (article L.&nbsp;2121-26 du code général des collectivités territoriales).</p>
+  </div>
+  {%- endif %}
+</section>
+
+<section class="bloc" id="groupements" aria-labelledby="titre-groupements">
+  <h2 id="titre-groupements" class="titre-decore">La commune et ses groupements</h2>
+  <p class="bloc-intro">Pour certains services, Trizac s'associe à d'autres communes au sein de groupements.</p>
+  <div class="panneau">
+    <ul class="liste-noms">
+      <li>Communauté de communes du Pays Gentiane</li>
+      <li>SIVOM d'aménagement pastoral du plateau de Trizac</li>
+      <li>Syndicat intercommunal de distribution rurale des eaux du Font Marilhou</li>
+      <li>Syndicat intercommunal d'aménagement de la zone nordique du Haut-Cantal</li>
+      <li>Syndicat intercommunal de cylindrage de la région de Riom-ès-Montagnes</li>
+      <li>Syndicat départemental d'énergies du Cantal</li>
+      <li>Syndicat mixte du parc naturel régional des Volcans d'Auvergne</li>
+      <li>Syndicat mixte AGEDI</li>
+    </ul>
+    <p class="note">D'après la base nationale des intercommunalités (Banatic).</p>
+  </div>
+</section>

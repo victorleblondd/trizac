@@ -1,0 +1,46 @@
+# Coordonnées et horaires de la mairie — utilisés dans l'en-tête, le pied de page et les pages.
+# Modifier ici une seule fois : tout le site se met à jour.
+# Sources : les informations publiées par la mairie et l'annuaire de l'administration Service-Public
+# (fiche « Mairie - Trizac », modifiée le 27 octobre 2026), qui concordent.
+
+nom: "Mairie de Trizac"
+adresse_ligne1: "1 place de la Mairie"
+adresse_ligne2: "15400 Trizac"
+telephone: "04 71 78 60 37"
+telephone_lien: "+33471786037"
+email: "mairie@trizac.fr"
+
+# Rendez-vous avec le maire (numéro donné par la mairie dans son avis du 22 décembre 2026)
+maire_telephone: "06 30 85 41 56"
+maire_telephone_lien: "+33630854156"
+maire_email: "serge.arnal@trizac.fr"
+
+facebook: "https://www.facebook.com/mairietrizac"
+
+# Horaires d'ouverture du secrétariat de mairie
+# (champs facultatifs : matin, apres_midi ; ferme: true pour un jour de fermeture)
+horaires_court: "le lundi, le mardi, le jeudi et le vendredi, de 9 h à 12 h"
+horaires_note: "Fermée le mercredi, le samedi, le dimanche et les jours fériés."
+horaires:
+  - jour: Lundi
+    matin: "9 h – 12 h"
+  - jour: Mardi
+    matin: "9 h – 12 h"
+  - jour: Mercredi
+    ferme: true
+  - jour: Jeudi
+    matin: "9 h – 12 h"
+  - jour: Vendredi
+    matin: "9 h – 12 h"
+  - jour: Samedi
+    ferme: true
+  - jour: Dimanche
+    ferme: true
+
+# Agence postale communale (dans les mêmes locaux que la bibliothèque et le point d'information touristique)
+agence_postale:
+  adresse_ligne1: "9 place de la Mairie"
+  adresse_ligne2: "15400 Trizac"
+  telephone: "36 31"
+  telephone_lien: "3631"
+  horaires: "Le mardi, le jeudi, le vendredi et le samedi, de 9 h à 12 h"

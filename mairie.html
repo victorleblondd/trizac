@@ -1,0 +1,152 @@
+---
+title: "La mairie"
+permalink: /mairie/
+chapo: "Horaires et coordonnées de la mairie de Trizac, agence postale communale, démarches administratives et accompagnement par France Services."
+description: "Mairie de Trizac : adresse, téléphone, courriel, horaires, rendez-vous avec le maire, agence postale communale, bois de chauffage, démarches et permanences France Services."
+---
+{%- assign m = site.data.mairie -%}
+{%- assign p = m.agence_postale -%}
+{%- include bandeau-annonce.html -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#contact">Contact et horaires</a></li>
+    <li><a href="#agence-postale">Agence postale</a></li>
+    <li><a href="#demarches">Vos démarches</a></li>
+    <li><a href="#france-services">France Services</a></li>
+    <li><a href="#informations">Rester informé</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="contact" aria-labelledby="titre-contact">
+  <h2 id="titre-contact" class="titre-decore">Nous contacter</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Coordonnées</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>{{ m.nom }}<br>{{ m.adresse_ligne1 }}<br>{{ m.adresse_ligne2 }}</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a></p>
+      </div>
+      <p class="note">Une connexion internet gratuite est accessible sur la place de la Mairie.</p>
+    </div>
+    <div class="panneau">
+      <h3>Horaires d'ouverture</h3>
+      {% include horaires.html semaine_complete=true %}
+      <p class="note">L'accueil au bureau et l'accueil téléphonique sont assurés à ces heures seulement.</p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Rencontrer vos élus</h3>
+      <p>Le maire, Serge Arnal, reçoit tous les usagers de la commune, sur rendez-vous. Contactez-le directement, par téléphone, par SMS ou par courriel&nbsp;:</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:{{ m.maire_telephone_lien }}">{{ m.maire_telephone }}</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:{{ m.maire_email }}">{{ m.maire_email | replace: "@", "@<wbr>" }}</a></p>
+      </div>
+      <p>Les adjoints reçoivent aussi en mairie, sur rendez-vous pris auprès du secrétariat.</p>
+      <p>{% include lien.html url="/conseil-municipal/" texte="Le conseil municipal" %}</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="agence-postale" aria-labelledby="titre-agence-postale">
+  <h2 id="titre-agence-postale" class="titre-decore">L'agence postale communale</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Courrier, colis et services de La Poste&nbsp;: l'agence postale communale est à deux pas de la mairie. Elle partage ses locaux avec la bibliothèque et le point d'information touristique.</p>
+      <p>Sur place, tous les habitants peuvent aussi&nbsp;:</p>
+      <ul class="liste-coches">
+        <li>faire des photocopies et numériser des documents&nbsp;;</li>
+        <li>consulter internet&nbsp;;</li>
+        <li>se faire aider pour utiliser un smartphone ou une tablette&nbsp;;</li>
+        <li>rencontrer France Services, une fois par mois.</li>
+      </ul>
+    </div>
+    <div class="panneau">
+      <h3>Adresse et horaires</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>{{ p.adresse_ligne1 }}<br>{{ p.adresse_ligne2 }}</span></p>
+        <p>{% include icone.html nom="telephone" %}<span><a href="tel:{{ p.telephone_lien }}">{{ p.telephone }}</a> (La Poste)</span></p>
+        <p>{% include icone.html nom="horloge" %}<span>{{ p.horaires | replace: " h", "&nbsp;h" }}</span></p>
+      </div>
+      <p class="note">Fermée le samedi 26&nbsp;décembre&nbsp;2026 et le samedi 2&nbsp;janvier&nbsp;2027.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="demarches" aria-labelledby="titre-demarches">
+  <h2 id="titre-demarches" class="titre-decore">Vos démarches</h2>
+  <p class="bloc-intro">Le secrétariat de mairie vous renseigne sur vos démarches&nbsp;: état civil, inscription sur les listes électorales, recensement citoyen, urbanisme, cimetière, cantine et garderie…</p>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>En ligne</h3>
+      <p>Acte de naissance, de mariage ou de décès, inscription sur les listes électorales, déclaration de travaux&nbsp;: la plupart des démarches se font sur <a href="https://www.service-public.gouv.fr/" rel="noopener">service-public.gouv.fr</a>, le site officiel de l'administration.</p>
+      <p>Carte d'identité, passeport, permis de conduire, carte grise&nbsp;: sur le site de l'<a href="https://ants.gouv.fr/" rel="noopener">Agence nationale des titres sécurisés</a>.</p>
+    </div>
+    <div class="panneau">
+      <h3>Bois de chauffage</h3>
+      <p>Vous vivez à Trizac toute l'année&nbsp;? Vous pouvez demander du bois de la forêt communale, gérée par l'Office national des forêts, pour votre usage personnel&nbsp;: une corde par an au plus, livrée non coupée, pour environ 120&nbsp;€, selon les quantités disponibles.</p>
+      <p>Il faut s'inscrire à la mairie. Les villages qui possèdent leurs propres bois ne sont pas concernés.</p>
+    </div>
+    <div class="panneau">
+      <h3>Cimetière</h3>
+      <p>Des panneaux sont posés sur les concessions qui paraissent à l'abandon. Si l'une d'elles est celle de votre famille, prenez contact avec la mairie&nbsp;: aucune reprise n'est décidée à ce stade.</p>
+      <p>{% include lien.html url="/infos-alertes/#2026-12-02-cimetiere-campagne-d-information-sur-les-concessions-funeraires" texte="La campagne d'information" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>Construire ou s'installer</h3>
+      <p>La mairie oriente les futurs habitants vers les maisons à vendre et propose des terrains à bâtir, notamment dans le lotissement Les Tilleuls. Elle vous aide dans les démarches d'urbanisme.</p>
+    </div>
+    <div class="panneau">
+      <h3>Réserver une salle ou un gîte</h3>
+      <p>La commune loue la salle des fêtes et trois gîtes, près de l'étang du Pioulat.</p>
+      <p>{% include lien.html url="/vie-locale/#salle" texte="La salle des fêtes" %}</p>
+      <p>{% include lien.html url="/decouvrir/#sejour" texte="Les gîtes communaux" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>Aides sociales</h3>
+      <p>La commission communale d'action sociale étudie les demandes d'aide des habitants&nbsp;: alimentation, chauffage, logement, dépense exceptionnelle… Renseignez-vous à la mairie&nbsp;: la demande se fait sur un imprimé et reste confidentielle.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="france-services" aria-labelledby="titre-france-services">
+  <h2 id="titre-france-services" class="titre-decore">France Services</h2>
+  <p class="bloc-intro">Impôts, santé, retraite, famille, emploi, titres d'identité, démarches en ligne&nbsp;: des agents vous accompagnent gratuitement dans vos démarches du quotidien.</p>
+  <div class="grille-2">
+    <div class="panneau">
+      <h3>À Trizac, une fois par mois</h3>
+      <p>La Maison France Services tient une permanence à l'agence postale, 9&nbsp;place de la Mairie, <strong>le troisième vendredi du mois, de 9&nbsp;h&nbsp;30 à 11&nbsp;h&nbsp;30</strong>.</p>
+      <p class="note">La permanence de décembre&nbsp;2026 a été annulée, en raison du déménagement du service à Riom-ès-Montagnes. Avant de vous déplacer en janvier, vérifiez la reprise au <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a>.</p>
+    </div>
+    <div class="panneau">
+      <h3>À Riom-ès-Montagnes</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>3 place Charles-de-Gaulle<br>15400 Riom-ès-Montagnes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471782950">04 71 78 29 50</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:efs@pays-gentiane.com">efs@<wbr>pays-gentiane.com</a></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du lundi au jeudi, <span class="sans-retour">9&nbsp;h&nbsp;–&nbsp;12&nbsp;h</span> et <span class="sans-retour">14&nbsp;h&nbsp;–&nbsp;17&nbsp;h</span>&nbsp;; le vendredi, <span class="sans-retour">9&nbsp;h&nbsp;–&nbsp;12&nbsp;h</span></span></p>
+      </div>
+      <p class="note">Nouveaux locaux, ouverts le 17&nbsp;décembre&nbsp;2026. Le relais petite enfance, l'accueil de loisirs Les Graines de Gentiane et le CLIC du Haut-Cantal, pour les personnes âgées, sont à la même adresse.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="informations" aria-labelledby="titre-informations">
+  <h2 id="titre-informations" class="titre-decore">Rester informé</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Infos &amp; Alertes</h3>
+      <p>Les avis de la mairie&nbsp;: horaires, travaux, circulation, rendez-vous.</p>
+      <p>{% include lien.html url="/infos-alertes/" texte="Les derniers avis" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>L'affichage légal</h3>
+      <p>Les arrêtés et les avis officiels, aussi affichés à la mairie.</p>
+      <p>{% include lien.html url="/affichage-legal/" texte="Affichage légal" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>Sur Facebook</h3>
+      <p>La mairie publie aussi des nouvelles et des photos de la commune sur sa page Facebook.</p>
+      <p>{% include lien.html url="https://www.facebook.com/mairietrizac" texte="La page de la mairie" %}</p>
+    </div>
+  </div>
+</section>

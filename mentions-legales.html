@@ -1,0 +1,68 @@
+---
+title: "Mentions légales"
+permalink: /mentions-legales/
+description: "Mentions légales, sources, crédits, données personnelles et accessibilité du site proposé pour la commune de Trizac."
+---
+{%- assign m = site.data.mairie -%}
+<div class="texte-legal">
+  <section class="bloc" aria-labelledby="titre-editeur">
+    <h2 id="titre-editeur">Éditeur du site</h2>
+    {%- if site.proposition %}
+    <p>Ce site est une <strong>proposition de nouveau site</strong> pour la commune de Trizac, présentée à la mairie. Il n'est pas, à ce stade, le site officiel de la commune&nbsp;: celui-ci reste <a href="{{ site.site_officiel_actuel }}">trizac.fr</a>.</p>
+    <p>Auteur de la proposition et directeur de la publication&nbsp;: Victor Leblond.</p>
+    <p>Pour toute démarche, adressez-vous à la mairie de Trizac&nbsp;: {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }} · téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+    {%- else %}
+    <p>Commune de Trizac<br>{{ m.nom }}, {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }}<br>Téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · Courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a></p>
+    <p>Directeur de la publication&nbsp;: Victor Leblond.</p>
+    {%- endif %}
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-hebergement">
+    <h2 id="titre-hebergement">Hébergement</h2>
+    <p>GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA&nbsp;94107, États-Unis.</p>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-sources">
+    <h2 id="titre-sources">Sources des contenus</h2>
+    <ul>
+      <li>Les informations publiées par la mairie de Trizac (relevées les 29 et 30&nbsp;décembre&nbsp;2026) et le site actuel de la commune (<a href="{{ site.site_officiel_actuel }}">trizac.fr</a>), pour les avis, l'affichage légal, les séances du conseil, les coordonnées, les services, les commerces, les producteurs, les artisans, les associations, la salle des fêtes, les gîtes, les randonnées, l'histoire, les légendes et la nature&nbsp;; l'annuaire de l'administration Service-Public (fiche modifiée le 27&nbsp;octobre&nbsp;2026), pour les coordonnées et les horaires de la mairie.</li>
+      <li>Le Répertoire national des élus (ministère de l'Intérieur, consulté le 29&nbsp;décembre&nbsp;2026), pour le conseil municipal et le conseil communautaire&nbsp;; la base nationale des intercommunalités (Banatic), pour les groupements dont la commune est membre&nbsp;; le Journal officiel, pour les associations.</li>
+      <li>L'Insee, pour la population (438&nbsp;habitants, population municipale 2025)&nbsp;; l'API Découpage administratif (geo.api.gouv.fr), pour la superficie et la communauté de communes&nbsp;; l'IGN, pour les altitudes&nbsp;; Wikipédia, pour les communes voisines et le nom occitan.</li>
+      <li>Le ministère de la Culture, pour l'église Saint-Beauzire (notice Mérimée <a href="https://pop.culture.gouv.fr/notice/merimee/PA00093706" rel="noopener">PA00093706</a>), le site de Cotteughes (notice <a href="https://pop.culture.gouv.fr/notice/merimee/PA00093705" rel="noopener">PA00093705</a>), les vitraux, les retables et les chapelles (base Palissy)&nbsp;; Émile Amé, <cite>Dictionnaire topographique du département du Cantal</cite>, 1897, article «&nbsp;Trizac&nbsp;», pour l'histoire de la commune.</li>
+      <li>Le ministère de la Santé (contrôle sanitaire de l'eau, base Hub'Eau), pour l'eau potable&nbsp;; VigiEau, le site de l'État, pour les restrictions liées à la sécheresse (consultés le 29&nbsp;décembre&nbsp;2026).</li>
+      <li>La communauté de communes du Pays Gentiane, pour France Services, la déchetterie et le transport à la demande&nbsp;; la Région Auvergne-Rhône-Alpes, pour la ligne de car&nbsp;; l'annuaire de l'éducation, pour l'école et le collège&nbsp;; Service-Public, pour la gendarmerie&nbsp;; l'office de tourisme Destination Haut Cantal, pour son bureau de Riom-ès-Montagnes&nbsp;; le camping Le Pioulat, pour ses dates d'ouverture.</li>
+    </ul>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-credits">
+    <h2 id="titre-credits">Crédits</h2>
+    <p>Photographies de Trizac&nbsp;: Morio60, 2&nbsp;août&nbsp;2011, Flickr, via Wikimedia Commons, licence <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.fr" rel="noopener">CC BY-SA 2.0</a>. Les images sont réduites. Sur les trois vues de la place, les plaques d'immatriculation et les visages ont été rendus illisibles.</p>
+    <ul>
+      <li>La place de la Mairie (accueil)&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Trizac_(Cantal)_-_7168281807.jpg" rel="noopener">«&nbsp;Trizac (Cantal) - 7168281807&nbsp;»</a>.</li>
+      <li>L'église Saint-Beauzire (accueil et page Découvrir)&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Trizac_(Cantal)_-_L%27%C3%A9glise_Saint-Beauzire.jpg" rel="noopener">«&nbsp;Trizac (Cantal) - L'église Saint-Beauzire&nbsp;»</a>.</li>
+      <li>Une maison ancienne et la fontaine (accueil)&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Trizac_(Cantal)_-_7168281027.jpg" rel="noopener">«&nbsp;Trizac (Cantal) - 7168281027&nbsp;»</a>.</li>
+      <li>L'église et la fontaine (page Découvrir)&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Trizac_(Cantal).jpg" rel="noopener">«&nbsp;Trizac (Cantal)&nbsp;»</a>.</li>
+      <li>Les retables (page Découvrir)&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Trizac_(Cantal)_-_L%27%C3%A9glise_Saint-Beauzire_-_7353495132.jpg" rel="noopener">«&nbsp;Trizac (Cantal) - L'église Saint-Beauzire - 7353495132&nbsp;»</a>.</li>
+    </ul>
+    <p>Blason du Cantal&nbsp;: dessin de Gretaz et contributeurs, <a href="https://commons.wikimedia.org/wiki/File:Blason_d%C3%A9partement_fr_Cantal.svg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA 3.0</a>, image adaptée.</p>
+  </section>
+
+  <section class="bloc" id="donnees" aria-labelledby="titre-donnees">
+    <h2 id="titre-donnees">Données personnelles</h2>
+    <p>Ce site ne comporte ni formulaire, ni cookie, ni outil de mesure d'audience. L'hébergeur peut enregistrer des données techniques de connexion, comme l'adresse IP, pour assurer la sécurité du service.</p>
+    <p>Pour toute question, contactez la mairie.</p>
+  </section>
+
+  <section class="bloc" id="accessibilite" aria-labelledby="titre-accessibilite">
+    <h2 id="titre-accessibilite">Accessibilité</h2>
+    {%- if site.proposition %}
+    <p>Une fois adopté par la commune, ce site devra être rendu accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- else %}
+    <p>La commune de Trizac s'engage à rendre son site accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- endif %}
+    <p><strong>État de conformité&nbsp;: non conforme.</strong> Aucun audit de conformité au référentiel général d'amélioration de l'accessibilité (RGAA) n'a encore été réalisé.</p>
+    <p>Les avis et les documents officiels sont donnés en texte, sur les pages <a href="{{ '/infos-alertes/' | relative_url }}">Infos &amp; Alertes</a> et <a href="{{ '/affichage-legal/' | relative_url }}">Affichage légal</a>. Les fiches des randonnées, publiées par la commune en PDF, ne le sont pas.</p>
+    <p>Si vous n'arrivez pas à accéder à un contenu, contactez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>&nbsp;: il vous sera transmis sous une autre forme.</p>
+    <p>Si vous n'obtenez pas de réponse satisfaisante, vous pouvez saisir le <a href="https://www.defenseurdesdroits.fr" rel="noopener">Défenseur des droits</a>.</p>
+  </section>
+</div>

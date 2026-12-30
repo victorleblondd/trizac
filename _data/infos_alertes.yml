@@ -1,0 +1,229 @@
+# =====================================================================
+#  INFOS & ALERTES DE LA MAIRIE
+#  La publication la plus récente se place TOUT EN HAUT de la liste.
+#
+#  Ajouter un avis en PDF :
+#    1. Déposer le fichier PDF dans le dossier  documents/infos-alertes/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous tout en haut de la liste, puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"               date de l'avis
+#    heure: "HH:MM"                   facultatif
+#    type: alerte                     alerte (rouge) ou info
+#    theme: eau                       eau, travaux (travaux et circulation), vie (services et vie locale)
+#    titre: "Titre de l'avis"
+#    resume: "Une ou deux phrases qui disent l'essentiel."
+#    fin: "AAAA-MM-JJ"                facultatif : dernier jour utile. Ensuite, l'avis ne figure plus parmi
+#                                     les derniers avis de l'accueil (il reste sur la page Infos & Alertes)
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"    facultatif : nom exact du fichier déposé
+#    bandeau_jusquau: "AAAA-MM-JJ"    facultatif : bandeau rouge sur l'accueil
+#                                     jusqu'à cette date incluse (alertes)
+#    lien: "/conseil-municipal/"      facultatif : page du site à ouvrir
+#    lien_texte: "Texte du lien"      (avec « lien »)
+#    texte: |                         le texte complet de l'avis, en HTML simple
+#      <p>…</p>
+#    photos:                          facultatif : photos sous le texte de l'avis
+#      - fichier: "nom.jpg"           déposé dans assets/images/avis/
+#        alt: "Ce que montre la photo."
+#        largeur: 1000                dimensions du fichier, en pixels
+#        hauteur: 750
+#
+#  Le champ « texte » est indispensable quand l'avis est une affiche (image ou PDF scanné) :
+#  il reprend toutes ses informations, pour les personnes qui ne peuvent pas lire l'image.
+# =====================================================================
+
+- date: "2026-12-30"
+  type: info
+  theme: vie
+  titre: "Vœux 2027 : tous les habitants invités le dimanche 10 janvier"
+  resume: "La cérémonie des vœux a lieu à la salle des fêtes, à 11 h. La municipalité y honorera des Trizacoises et des Trizacois qui se sont illustrés en 2026."
+  fin: "2027-01-10"
+  lien: "/vie-locale/#agenda"
+  lien_texte: "Les prochains rendez-vous"
+  texte: |
+    <p>Monsieur le Maire, les conseillers municipaux et l'ensemble des personnels de la commune de Trizac vous souhaitent une très belle année&nbsp;2027, porteuse de bonheur, de réussites, de moments précieux et surtout d'entente et de santé.</p>
+    <p>Pour débuter l'année dans une atmosphère chaleureuse et conviviale, les habitants de la commune sont conviés à la cérémonie des vœux, le <strong>dimanche 10&nbsp;janvier à 11&nbsp;h</strong>, à la <strong>salle des fêtes</strong>, au cours de laquelle, des Trizacoises et des Trizacois s'étant illustrés au plan international, national ou départemental en&nbsp;2026, seront honorés par la municipalité.</p>
+
+- date: "2026-12-28"
+  type: info
+  theme: vie
+  titre: "Défibrillateurs : mise en service en janvier"
+  resume: "Les trois nouveaux défibrillateurs attendent leur alimentation électrique : ils seront mis en service en janvier 2027. Une initiation à leur utilisation sera proposée au premier trimestre."
+  lien: "/vie-pratique/#defibrillateurs"
+  lien_texte: "Où trouver un défibrillateur"
+  texte: |
+    <p>Vous avez été informés de l'acquisition et de l'installation de 3&nbsp;défibrillateurs fin novembre à Trizac. Ils ont bien été réceptionnés en mairie mais compte tenu qu'il convient, pour chacun d'eux, de créer une alimentation électrique indépendante, ils seront mis en service au courant du mois de janvier aux emplacements initialement prévus.</p>
+    <p>Une initiation à leur utilisation sera proposée aux représentants des associations, aux personnels éducatifs et municipaux au cours du premier trimestre&nbsp;2027.</p>
+    <p>Le maire</p>
+
+- date: "2026-12-22"
+  type: info
+  theme: vie
+  titre: "Secrétariat de mairie fermé les 24 et 31 décembre"
+  resume: "En cas d'urgence, vous pouvez joindre directement le maire, par courriel, par SMS ou par téléphone."
+  fin: "2026-12-31"
+  lien: "/mairie/#contact"
+  lien_texte: "Contact et horaires de la mairie"
+  texte: |
+    <p>Le secrétariat de la mairie sera exceptionnellement fermé, les <strong>24 et 31&nbsp;décembre&nbsp;2026</strong>.</p>
+    <p>En cas d'urgence ou de situations particulières, vous pouvez contacter directement le maire, Serge Arnal, soit par courriel (<a href="mailto:serge.arnal@trizac.fr">serge.arnal@trizac.fr</a>), SMS ou téléphoniquement (<a href="tel:+33630854156">06&nbsp;30&nbsp;85&nbsp;41&nbsp;56</a>).</p>
+    <p>Tous les membres de la municipalité vous souhaitent de bonnes fêtes de fin d'année.</p>
+    <p>Le maire</p>
+
+- date: "2026-12-21"
+  type: info
+  theme: travaux
+  titre: "Salle des fêtes indisponible jusqu'au 8 janvier inclus"
+  resume: "Le parquet de la salle est poncé et vitrifié : elle n'est ni disponible ni accessible du 21 décembre 2026 au 8 janvier 2027 inclus."
+  fin: "2027-01-08"
+  lien: "/vie-locale/#salle"
+  lien_texte: "Louer la salle des fêtes"
+  texte: |
+    <p>Pour information&nbsp;:</p>
+    <p>En raison de travaux de ponçage et de vitrification du parquet de la salle des fêtes, celle-ci n'est pas disponible ni accessible du <strong>21/12/2026 au 08/01/2027 inclus</strong>.</p>
+    <p>Merci de votre compréhension.</p>
+    <p>Le maire</p>
+
+- date: "2026-12-14"
+  type: info
+  theme: vie
+  titre: "Vente de terrains : appel à candidature de la Safer"
+  resume: "Deux ensembles de parcelles à Trizac, de 5,7 et 10,4 hectares. La date limite de réponse était le 23 décembre 2026."
+  fin: "2026-12-23"
+  pdf: "2026-12-14-safer-appel-a-candidature.pdf"
+  texte: |
+    <p>Pour information (document également affiché en mairie). Attention, date limite de réponse à l'appel de candidature à la Safer&nbsp;: <strong>23/12/2026</strong>.</p>
+    <p><strong>Appel à candidature</strong><br>Publication effectuée en application des articles L.&nbsp;141-1, L.&nbsp;141-2, L.&nbsp;143-3, L.&nbsp;143-7-2 et R.&nbsp;142-3 du Code rural et de la pêche maritime.</p>
+    <p>La Safer Auvergne-Rhône-Alpes se propose d'attribuer par rétrocession, substitution ou échange tout ou partie des biens suivants qu'elle possède ou qu'elle envisage d'acquérir. Toutes les parcelles sont sur la commune de Trizac, soumise au règlement national d'urbanisme (RNU).</p>
+    <div class="tableau-defilant">
+    <table>
+      <caption>Dossier AS 15 26 0083 01&nbsp;: 5&nbsp;ha 73&nbsp;a 71&nbsp;ca, dont 1&nbsp;ha 43&nbsp;a 80&nbsp;ca de bois, sans bâtiment, libre</caption>
+      <thead><tr><th scope="col">Lieu-dit</th><th scope="col">Parcelle</th><th scope="col">Surface</th><th scope="col">Nature</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Les Florides</th><td>F&nbsp;170</td><td>48&nbsp;a 70&nbsp;ca</td><td>Prés</td></tr>
+        <tr><th scope="row">Prés d'Amale</th><td>F&nbsp;342</td><td>24&nbsp;a 20&nbsp;ca</td><td>Prés</td></tr>
+        <tr><th scope="row">Lieuchy</th><td>F&nbsp;442</td><td>1&nbsp;a 09&nbsp;ca</td><td>Jardins</td></tr>
+        <tr><th scope="row">Le Tillo</th><td>F&nbsp;458</td><td>26&nbsp;a 20&nbsp;ca</td><td>Pâtures</td></tr>
+        <tr><th scope="row">Le Tillo</th><td>F&nbsp;469</td><td>1&nbsp;ha 13&nbsp;a 30&nbsp;ca</td><td>Prés</td></tr>
+        <tr><th scope="row">La Ribeyre de Lieuchy</th><td>F&nbsp;533</td><td>17&nbsp;a 55&nbsp;ca</td><td>Landes</td></tr>
+        <tr><th scope="row">La Ribeyre de Lieuchy</th><td>F&nbsp;542</td><td>6&nbsp;a 40&nbsp;ca</td><td>Landes</td></tr>
+        <tr><th scope="row">La Ribeyre de Lieuchy</th><td>F&nbsp;560</td><td>17&nbsp;a 70&nbsp;ca</td><td>Landes</td></tr>
+        <tr><th scope="row">La Ribeyre de Lieuchy</th><td>F&nbsp;567</td><td>10&nbsp;a 47&nbsp;ca</td><td>Landes</td></tr>
+        <tr><th scope="row">Sur la Roche Grande</th><td>F&nbsp;651</td><td>59&nbsp;a 20&nbsp;ca</td><td>Pâtures</td></tr>
+        <tr><th scope="row">Les Bois du Mouly</th><td>F&nbsp;652</td><td>1&nbsp;ha 05&nbsp;a 10&nbsp;ca</td><td>Pâtures</td></tr>
+        <tr><th scope="row">Les Bois du Mouly</th><td>F&nbsp;653</td><td>1&nbsp;ha 34&nbsp;a 20&nbsp;ca</td><td>Taillis sous futaie</td></tr>
+        <tr><th scope="row">Les Bois du Mouly</th><td>F&nbsp;658</td><td>9&nbsp;a 60&nbsp;ca</td><td>Taillis sous futaie</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="tableau-defilant">
+    <table>
+      <caption>Dossier AS 15 26 0082 01&nbsp;: 10&nbsp;ha 39&nbsp;a 93&nbsp;ca, dont 90&nbsp;a 60&nbsp;ca de bois, avec un bâtiment d'exploitation de plus de 5&nbsp;ans, libre</caption>
+      <thead><tr><th scope="col">Lieu-dit</th><th scope="col">Parcelle</th><th scope="col">Surface</th><th scope="col">Nature</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Lacoste</th><td>E&nbsp;348</td><td>3&nbsp;a 35&nbsp;ca</td><td>Sols</td></tr>
+        <tr><th scope="row">Lacoste</th><td>E&nbsp;349</td><td>90&nbsp;ca</td><td>Sols</td></tr>
+        <tr><th scope="row">Lacoste</th><td>E&nbsp;359</td><td>68&nbsp;a 40&nbsp;ca</td><td>Prés</td></tr>
+        <tr><th scope="row">Rouchaze</th><td>E&nbsp;399</td><td>44&nbsp;a 10&nbsp;ca</td><td>Prés</td></tr>
+        <tr><th scope="row">Rouchaze</th><td>E&nbsp;402</td><td>1&nbsp;ha 20&nbsp;a 40&nbsp;ca</td><td>Prés</td></tr>
+        <tr><th scope="row">Rouchaze</th><td>E&nbsp;416</td><td>1&nbsp;ha 77&nbsp;a 58&nbsp;ca</td><td>Pâtures</td></tr>
+        <tr><th scope="row">La Levade</th><td>E&nbsp;420</td><td>30&nbsp;a 80&nbsp;ca</td><td>Prés</td></tr>
+        <tr><th scope="row">La Levade</th><td>E&nbsp;434</td><td>2&nbsp;ha 43&nbsp;a 90&nbsp;ca</td><td>Pâtures</td></tr>
+        <tr><th scope="row">Les Bessades</th><td>E&nbsp;444</td><td>1&nbsp;ha 86&nbsp;a 90&nbsp;ca</td><td>Prés</td></tr>
+        <tr><th scope="row">Les Prades Sud</th><td>E&nbsp;711</td><td>31&nbsp;a 70&nbsp;ca</td><td>Pâtures</td></tr>
+        <tr><th scope="row">Les Prades Sud</th><td>E&nbsp;712</td><td>41&nbsp;a 30&nbsp;ca</td><td>Pâtures</td></tr>
+        <tr><th scope="row">Les Côtes de la Ribeyre</th><td>E&nbsp;904</td><td>22&nbsp;a 30&nbsp;ca</td><td>Taillis sous futaie</td></tr>
+        <tr><th scope="row">Les Bois de Chauvel</th><td>E&nbsp;928&nbsp;J</td><td>34&nbsp;a 15&nbsp;ca</td><td>Taillis sous futaie</td></tr>
+        <tr><th scope="row">Les Bois de Chauvel</th><td>E&nbsp;928&nbsp;K</td><td>34&nbsp;a 15&nbsp;ca</td><td>Taillis simple</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Les personnes intéressées devront déposer leur candidature au plus tard dans un délai de 2&nbsp;jours ouvrés suivant la date du 21/12/2026 (passé ce délai, les demandes ne seront plus prises en considération), soit en ligne sur le site internet de la Safer <a href="https://www.safer-aura.fr" rel="noopener">safer-aura.fr</a>, soit par mail à <a href="mailto:direction15@safer-aura.fr">direction15@<wbr>safer-aura.fr</a> (voire par écrit postal).</p>
+    <p>Elles pourront obtenir toutes informations utiles auprès du service départemental de la Safer Auvergne-Rhône-Alpes, 27&nbsp;rue Paul-Doumer, 15000&nbsp;Aurillac, tél.&nbsp;<a href="tel:+33471483475">04&nbsp;71&nbsp;48&nbsp;34&nbsp;75</a>, ou auprès du siège, à Lyon.</p>
+    <p>Cet avis ne saurait en aucun cas être considéré comme un engagement de la Safer à l'égard des candidats.</p>
+
+- date: "2026-12-07"
+  type: info
+  theme: vie
+  titre: "Agence postale fermée les samedis 26 décembre et 2 janvier"
+  resume: "L'agence postale communale est exceptionnellement fermée pendant les fêtes, les samedis 26 décembre 2026 et 2 janvier 2027."
+  fin: "2027-01-02"
+  lien: "/mairie/#agence-postale"
+  lien_texte: "L'agence postale communale"
+  texte: |
+    <p><strong>Information – Fermeture exceptionnelle de l'agence postale de Trizac</strong></p>
+    <p>Nous informons les habitants que l'Agence Postale Communale de Trizac sera exceptionnellement fermée les jours suivants&nbsp;:</p>
+    <ul>
+      <li><strong>samedi 26&nbsp;décembre&nbsp;2026</strong>&nbsp;;</li>
+      <li><strong>samedi 2&nbsp;janvier&nbsp;2027</strong>.</li>
+    </ul>
+    <p>Nous vous remercions de bien vouloir prendre vos dispositions en conséquence.</p>
+    <p>L'Agence Postale vous souhaite de très belles fêtes de fin d'année.</p>
+
+- date: "2026-12-03"
+  type: info
+  theme: vie
+  titre: "Téléthon : le feu d'artifice à voir ou à revoir"
+  resume: "Le feu d'artifice du 28 novembre, qui a clôturé la journée organisée par l'Amicale des sapeurs-pompiers, a été filmé par un drone."
+  texte: |
+    <p>La journée du Téléthon, du samedi 28&nbsp;novembre, organisée par l'Amicale des sapeurs-pompiers, s'est clôturée par un feu d'artifice pour les habitants de Trizac et pour ceux des communes avoisinantes et en remerciements à tous les membres des associations qui se sont impliqués dans un esprit de bienveillance et de solidarité pour cet évènement.</p>
+    <p>Vous pouvez voir ou revoir ce feu d'artifice dont la vidéo ci-après a été prise avec un drone en cliquant sur le lien&nbsp;: <a href="https://fb.watch/LhtjkoIEAm/" rel="noopener">la vidéo du feu d'artifice, sur Facebook</a>.</p>
+
+- date: "2026-12-02"
+  type: info
+  theme: vie
+  titre: "Vente d'herbe sur pied : les offres jusqu'au 4 janvier à midi"
+  resume: "La commune vend l'herbe de parcelles communales (10,5 hectares) pour la saison 2027. Prix de base : 500 €. Les offres se remettent à la mairie, sous pli confidentiel, au plus tard le 4 janvier 2027 à 12 h."
+  fin: "2027-01-04"
+  lien: "/affichage-legal/#vente-d-herbe-sur-pied-2027"
+  lien_texte: "L'avis de publicité complet"
+  texte: |
+    <p>La commune de Trizac vous informe de la vente d'herbes sur pied pour l'année&nbsp;2027 dans les conditions ci-après.</p>
+    <p>L'avis de publicité est consultable en mairie et dans la presse locale.</p>
+
+- date: "2026-12-02"
+  type: info
+  theme: vie
+  titre: "Cimetière : campagne d'information sur les concessions funéraires"
+  resume: "Des panneaux sont posés sur les concessions qui paraissent à l'abandon : ils invitent les familles à prendre contact avec la mairie. Aucune décision de reprise n'est prise à ce stade."
+  lien: "/affichage-legal/#ar-031-2026"
+  lien_texte: "L'arrêté du 23 octobre 2026"
+  texte: |
+    <p><strong>Reprise de concessions funéraires.</strong> Une campagne d'information préalable est organisée au sein du cimetière communal de Trizac concernant les concessions funéraires présentant des signes apparents d'absence d'entretien depuis de nombreuses années ou de déshérence et susceptibles, sous réserve de vérifications, d'être concernées par une procédure de reprise pour état d'abandon.</p>
+    <p>Des panneaux individuels seront apposés temporairement sur les sépultures concernées. Ces panneaux inviteront les familles, ayants droit ou personnes chargées de l'entretien à prendre contact avec la mairie de Trizac.</p>
+    <p>Cette démarche constitue une information préalable et ne vaut ni constat réglementaire d'abandon ni décision de reprise de la concession.</p>
+    <p>La municipalité remercie chacun de sa compréhension et sa coopération pour préserver la dignité des sépultures et la mémoire de celles et ceux qui y reposent.</p>
+    <p>L'arrêté ci-joint portant organisation de cette campagne d'information a été pris par le maire, le 23&nbsp;octobre&nbsp;2026. Il renvoie à la législation et réglementation des cimetières contenues dans les articles du code général des collectivités territoriales et explicite les modalités d'information mises en œuvre.</p>
+    <p>Le maire de la commune de Trizac</p>
+
+- date: "2026-11-26"
+  type: info
+  theme: vie
+  titre: "Repas des aînés le samedi 9 janvier 2027"
+  resume: "Les habitants de plus de 65 ans sont invités par la municipalité à la salle des fêtes, pour un menu festif et des animations."
+  fin: "2027-01-09"
+  lien: "/vie-locale/#agenda"
+  lien_texte: "Les prochains rendez-vous"
+  texte: |
+    <p>Retenez dès à présent cette date, le <strong>9&nbsp;janvier&nbsp;2027</strong>, les habitants de Trizac, âgés de plus de 65&nbsp;ans sont invités par la municipalité pour le repas annuel des aînés, à la <strong>salle des fêtes</strong>.</p>
+    <p>Dans un esprit bienveillant et convivial, un menu festif et des animations (audiovisuelles, musicales, danses…) vous seront concoctées par la Commission communale des actions sociales (C.C.A.S.).</p>
+    <p>Des invitations individuelles vous seront envoyées fin décembre.</p>
+    <p>Au plaisir de partager un moment agréable avec vous.</p>
+    <p>Le maire, Serge Arnal</p>
+
+- date: "2026-10-29"
+  type: info
+  theme: vie
+  titre: "Apiculteurs : déclarez vos ruches avant le 31 décembre"
+  resume: "La déclaration est obligatoire chaque année, dès la première colonie d'abeilles. Elle se fait en ligne, du 1er septembre au 31 décembre."
+  fin: "2026-12-31"
+  texte: |
+    <p>Apiculteurs, déclarez vos ruches du <strong>1<sup>er</sup>&nbsp;septembre au 31&nbsp;décembre</strong> sur le site&nbsp;: <a href="https://mesdemarches.agriculture.gouv.fr" rel="noopener">mesdemarches.<wbr>agriculture.gouv.fr</a>.</p>
+    <p>D'après l'affiche du ministère de l'Agriculture&nbsp;:</p>
+    <ul>
+      <li>c'est une obligation annuelle pour tout détenteur de colonies d'abeilles, dès la première colonie détenue&nbsp;;</li>
+      <li>toutes les colonies sont à déclarer, qu'elles soient en ruches, en ruchettes ou en ruchettes de fécondation&nbsp;;</li>
+      <li>la procédure, simplifiée, se fait en ligne.</li>
+    </ul>
+    <p>Cette déclaration permet de connaître l'évolution du cheptel apicole, d'améliorer la santé des abeilles et de mobiliser des aides européennes.</p>

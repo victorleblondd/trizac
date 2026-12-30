@@ -1,0 +1,7 @@
+{%- comment -%}
+  Typographie française d'un texte court des fichiers _data (titre, résumé, rendez-vous) :
+  espaces insécables devant « : ; ? ! € », dans les guillemets et les heures (une plage horaire « 9 h – 12 h »
+  n'est jamais coupée en fin de ligne), devant le nom du mois (« 21 décembre »), et « er » en exposant.
+  Paramètre : texte (obligatoire)
+{%- endcomment -%}
+{{- include.texte | replace: " :", "&nbsp;:" | replace: " ;", "&nbsp;;" | replace: " ?", "&nbsp;?" | replace: " !", "&nbsp;!" | replace: " €", "&nbsp;€" | replace: "« ", "«&nbsp;" | replace: " »", "&nbsp;»" | replace: " – ", "&nbsp;–&#8288;&nbsp;" | replace: " h ", "&nbsp;h&nbsp;" | replace: " h&nbsp;", "&nbsp;h&nbsp;" | replace: " h.", "&nbsp;h." | replace: " h,", "&nbsp;h," | replace: " janvier", "&nbsp;janvier" | replace: " février", "&nbsp;février" | replace: " mars", "&nbsp;mars" | replace: " avril", "&nbsp;avril" | replace: " juin", "&nbsp;juin" | replace: " juillet", "&nbsp;juillet" | replace: " août", "&nbsp;août" | replace: " septembre", "&nbsp;septembre" | replace: " octobre", "&nbsp;octobre" | replace: " novembre", "&nbsp;novembre" | replace: " décembre", "&nbsp;décembre" | replace: "1er ", "1<sup>er</sup> " | replace: "1er&nbsp;", "1<sup>er</sup>&nbsp;" -}}

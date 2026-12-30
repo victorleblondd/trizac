@@ -1,0 +1,187 @@
+---
+layout: default
+title: Accueil
+permalink: /
+classe_corps: page-accueil
+description: "Trizac (Cantal), bourg de montagne du Pays Gentiane : infos et alertes de la mairie, horaires, agence postale, commerces, école, randonnées et patrimoine."
+---
+{%- assign m = site.data.mairie -%}
+{%- assign aujourdhui = site.time | date: "%Y-%m-%d" -%}
+{%- include bandeau-annonce.html -%}
+{%- assign alerte = nil -%}
+{%- for it in site.data.infos_alertes -%}{%- if it.type == "alerte" -%}{%- assign alerte = it -%}{%- break -%}{%- endif -%}{%- endfor -%}
+{%- if alerte %}
+{%- capture ancre_alerte -%}{{ alerte.date }}-{{ alerte.titre | slugify: "latin" }}{%- endcapture -%}
+<div class="bandeau-alerte" role="region" aria-label="Alerte de la mairie" data-bandeau-date="{{ alerte.date }}"{% if alerte.bandeau_jusquau %} data-bandeau-fin="{{ alerte.bandeau_jusquau }}"{% endif %} hidden>
+  <div class="conteneur">
+    {% include icone.html nom="alerte" %}
+    <div class="bandeau-alerte-texte">
+      <p class="bandeau-alerte-titre">Alerte&nbsp;: {% include typo.html texte=alerte.titre %}</p>
+      <p>{% include typo.html texte=alerte.resume %}</p>
+    </div>
+    <a class="bouton bouton--clair" href="{{ '/infos-alertes/' | relative_url }}#{{ ancre_alerte }}">Lire l'alerte</a>
+  </div>
+</div>
+{%- endif %}
+
+<section class="heros" aria-labelledby="titre-accueil" data-diaporama>
+  {%- comment -%}
+    Diaporama : la première photo s'affiche tout de suite, les suivantes se chargent après la page.
+    La légende de chaque photo (data-legende) s'affiche à côté des commandes.
+  {%- endcomment %}
+  <div class="heros-diapos" aria-hidden="true">
+    <div class="heros-diapo heros-diapo--place heros-diapo--active" data-legende="La place de la Mairie, la fontaine et l'église" style="--photo: url('{{ '/assets/images/place-de-la-mairie.jpg' | relative_url }}')"></div>
+    <div class="heros-diapo heros-diapo--eglise" data-legende="Le clocher et le porche de l'église Saint-Beauzire" data-photo="{{ '/assets/images/eglise-saint-beauzire.jpg' | relative_url }}"></div>
+    <div class="heros-diapo heros-diapo--maison" data-legende="Une maison ancienne, près de la fontaine" data-photo="{{ '/assets/images/maison-et-fontaine.jpg' | relative_url }}"></div>
+  </div>
+  <div class="conteneur">
+    <div class="heros-contenu">
+      <h1 id="titre-accueil">Bienvenue à <span class="nom-commune">Trizac</span></h1>
+      <p>Un bourg de montagne entre la planèze et les bois du Marilhou, dans le Parc naturel régional des Volcans d'Auvergne.</p>
+      <ul class="heros-chiffres" aria-label="Trizac en chiffres">
+        <li><span class="heros-chiffre">438</span><span>habitants</span></li>
+        <li><span class="heros-chiffre">965&nbsp;m</span><span>d'altitude</span></li>
+        <li><span class="heros-chiffre">45&nbsp;km²</span><span>de superficie</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="heros-photo">
+    <p class="heros-legende" data-legende-photo>La place de la Mairie, la fontaine et l'église</p>
+    <div class="heros-commandes" role="group" aria-label="Photos de la commune" hidden>
+      <button type="button" class="heros-pause" data-pause aria-label="Mettre en pause le diaporama">{% include icone.html nom="pause" classe="icone-pause" %}{% include icone.html nom="lecture" classe="icone-lecture" %}</button>
+      <button type="button" class="heros-point" data-diapo="0" aria-label="Photo 1 sur 3 : la place de la Mairie" aria-current="true"></button>
+      <button type="button" class="heros-point" data-diapo="1" aria-label="Photo 2 sur 3 : l'église Saint-Beauzire"></button>
+      <button type="button" class="heros-point" data-diapo="2" aria-label="Photo 3 sur 3 : une maison ancienne"></button>
+    </div>
+  </div>
+</section>
+
+<nav class="conteneur acces-rapides" aria-label="Accès rapides de l'accueil">
+  <ul>
+    <li><a href="{{ '/infos-alertes/' | relative_url }}"><span class="pastille pastille--alerte">{% include icone.html nom="alerte" %}</span>Infos &amp; Alertes</a></li>
+    <li><a href="{{ '/mairie/' | relative_url }}#contact"><span class="pastille">{% include icone.html nom="horloge" %}</span>Horaires et contact</a></li>
+    <li><a href="{{ '/mairie/' | relative_url }}#agence-postale"><span class="pastille">{% include icone.html nom="colis" %}</span>Agence postale</a></li>
+    <li><a href="{{ '/vie-locale/' | relative_url }}#commerces"><span class="pastille">{% include icone.html nom="boutique" %}</span>Commerces</a></li>
+    <li><a href="{{ '/decouvrir/' | relative_url }}#patrimoine"><span class="pastille">{% include icone.html nom="eglise" %}</span>Patrimoine</a></li>
+    <li><a href="{{ '/decouvrir/' | relative_url }}#randonnees"><span class="pastille">{% include icone.html nom="montagne" %}</span>Randonnées</a></li>
+  </ul>
+</nav>
+
+<section class="section" aria-labelledby="titre-infos">
+  <div class="conteneur accueil-infos">
+    <div>
+      <div class="section-entete">
+        <div>
+          <h2 id="titre-infos">Infos &amp; Alertes</h2>
+          <p>Les derniers avis de la mairie.</p>
+        </div>
+        {% include lien.html url="/infos-alertes/" texte="Tous les avis" %}
+      </div>
+      {%- if site.data.infos_alertes.size > 0 %}
+      <div class="liste-avis">
+        {%- comment -%} Les trois derniers avis encore utiles (champ « fin » non dépassé) {%- endcomment -%}
+        {%- assign affiches = 0 -%}
+        {%- for it in site.data.infos_alertes -%}
+        {%- assign fin_avis = it.fin | default: "9999-12-31" -%}
+        {%- if fin_avis >= aujourdhui and affiches < 3 %}
+        {% include avis.html item=it compact=true %}
+        {%- assign affiches = affiches | plus: 1 -%}
+        {%- endif -%}
+        {%- endfor %}
+      </div>
+      {%- else %}
+      <p class="aucun-resultat">Aucun avis n'est publié pour le moment. Coupures d'eau ou d'électricité, travaux, animations : les avis de la mairie seront publiés ici.</p>
+      {%- endif %}
+    </div>
+    <aside class="carte carte-mairie" aria-labelledby="titre-mairie">
+      <h2 id="titre-mairie" class="h3-like">La mairie</h2>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>{{ m.adresse_ligne1 }}<br>{{ m.adresse_ligne2 }}</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a></p>
+      </div>
+      {% include horaires.html %}
+      <p class="note">Le maire reçoit sur rendez-vous, au <a href="tel:{{ m.maire_telephone_lien }}">{{ m.maire_telephone }}</a>.</p>
+      {% include lien.html url="/mairie/" texte="La mairie et vos démarches" %}
+    </aside>
+  </div>
+</section>
+
+{%- assign a_venir = 0 -%}
+{%- for ev in site.data.agenda -%}{%- assign fin = ev.fin | default: ev.date -%}{%- if fin >= aujourdhui -%}{%- assign a_venir = a_venir | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if a_venir > 0 %}
+
+<section class="section section--teintee" aria-labelledby="titre-agenda" data-section-agenda>
+  <div class="conteneur">
+    <div class="section-entete">
+      <div>
+        <h2 id="titre-agenda">À ne pas manquer</h2>
+        <p>Les prochains rendez-vous de la commune et des associations.</p>
+      </div>
+      {% include lien.html url="/vie-locale/#agenda" texte="Tous les rendez-vous" %}
+    </div>
+    {% include agenda.html limite=6 %}
+  </div>
+</section>
+{%- endif %}
+
+<section class="section{% if a_venir == 0 %} section--teintee{% endif %}" aria-labelledby="titre-decouvrir">
+  <div class="conteneur">
+    <div class="section-entete">
+      <div>
+        <h2 id="titre-decouvrir">Découvrir Trizac</h2>
+        <p>Une église romane et ses vitraux anciens, un village médiéval abandonné et des sentiers à travers la planèze.</p>
+      </div>
+      {% include lien.html url="/decouvrir/" texte="La commune et son patrimoine" %}
+    </div>
+    <div class="grille-cartes">
+      <article class="carte carte-article">
+        <div class="carte-article-corps">
+          <p class="surtitre">Monument historique</p>
+          <h3><a class="lien-etendu" href="{{ '/decouvrir/' | relative_url }}#eglise">L'église Saint-Beauzire</a></h3>
+          <p>Un clocher au-dessus d'un porche du XIII<sup>e</sup>&nbsp;siècle, des chapiteaux sculptés, trois retables baroques et des vitraux parmi les plus anciens du Cantal.</p>
+        </div>
+      </article>
+      <article class="carte carte-article">
+        <div class="carte-article-corps">
+          <p class="surtitre">Terre de légendes</p>
+          <h3><a class="lien-etendu" href="{{ '/decouvrir/' | relative_url }}#cotteughes">Les cases de Cotteughes</a></h3>
+          <p>Un village à demi enterré, déserté au Moyen Âge. On raconte que des fées l'habitaient et qu'un trésor y dort encore.</p>
+        </div>
+      </article>
+      <article class="carte carte-article">
+        <div class="carte-article-corps">
+          <p class="surtitre">À pied, de 5 à 12&nbsp;km</p>
+          <h3><a class="lien-etendu" href="{{ '/decouvrir/' | relative_url }}#randonnees">Sept randonnées</a></h3>
+          <p>La Gentiane, la Montagnoune, la Reine blanche… Cinq itinéraires partent de la place de la Mairie, avec leur fiche à imprimer.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section{% if a_venir > 0 %} section--teintee{% endif %}" aria-labelledby="titre-elus">
+  <div class="conteneur">
+    <div class="section-entete">
+      <div>
+        <h2 id="titre-elus">Vos élus</h2>
+        <p>Le maire et ses trois adjoints, élus en mars 2026.</p>
+      </div>
+      {% include lien.html url="/conseil-municipal/" texte="Le conseil municipal" %}
+    </div>
+    {%- assign e = site.data.elus %}
+    <div class="grille-4">
+      <div class="panneau carte-elu">
+        <p class="fonction">{{ e.maire.fonction }}</p>
+        <p class="nom">{{ e.maire.nom }}</p>
+      </div>
+      {%- for a in e.adjoints %}
+      <div class="panneau carte-elu">
+        <p class="fonction">{{ a.fonction | replace: "1er", "1<sup>er</sup>" | replace: "1re", "1<sup>re</sup>" | replace: "2e", "2<sup>e</sup>" | replace: "3e", "3<sup>e</sup>" }}</p>
+        <p class="nom">{{ a.nom }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+    <p class="note bloc-suite">Le maire reçoit sur rendez-vous, au <a href="tel:{{ m.maire_telephone_lien }}">{{ m.maire_telephone }}</a>. Pour les adjoints, adressez-vous au secrétariat de mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
+  </div>
+</section>

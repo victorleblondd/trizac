@@ -1,0 +1,230 @@
+# =====================================================================
+#  AFFICHAGE LÉGAL
+#  Le document le plus récent se place TOUT EN HAUT de la liste « documents ».
+#
+#  Ajouter un document :
+#    1. Déposer le fichier PDF dans le dossier  documents/affichage-legal/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous en tête de la liste « documents », puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"                date du document (signature)
+#    type: compte-rendu                compte-rendu, deliberation, proces-verbal,
+#                                      convocation, arrete-municipal,
+#                                      arrete-prefectoral, avis ou divers
+#    numero: "AR_010_2026"             facultatif : sert aussi d'adresse directe (#ar-010-2026)
+#    ancre: "sujet-court"              facultatif : adresse directe d'un document sans numéro
+#    titre: "Objet du document"
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"  facultatif : nom exact du fichier déposé
+#    resume: "Une phrase."             facultatif
+#    texte: |                          le texte du document, en HTML simple : à remplir
+#      <p>…</p>                        quand il n'y a pas de PDF, ou quand le PDF est un scan
+# =====================================================================
+
+# Types de documents proposés dans le filtre (seuls les types présents s'affichent)
+types:
+  - code: compte-rendu
+    nom: "Compte rendu de séance"
+    pluriel: "Comptes rendus"
+  - code: deliberation
+    nom: "Délibérations"
+    pluriel: "Délibérations"
+  - code: proces-verbal
+    nom: "Procès-verbal"
+    pluriel: "Procès-verbaux"
+  - code: convocation
+    nom: "Convocation"
+    pluriel: "Convocations"
+  - code: arrete-municipal
+    nom: "Arrêté municipal"
+    pluriel: "Arrêtés municipaux"
+  - code: arrete-prefectoral
+    nom: "Arrêté préfectoral"
+    pluriel: "Arrêtés préfectoraux"
+  - code: avis
+    nom: "Avis de publicité"
+    pluriel: "Avis"
+  - code: divers
+    nom: "Divers"
+    pluriel: "Divers"
+
+# Années proposées dans le filtre
+annees: [2026, 2023]
+
+# Documents publiés
+documents:
+  - date: "2026-12-18"
+    type: arrete-municipal
+    numero: "AR_037_2026"
+    titre: "Église Saint-Beauzire : accès interdit à la tribune et à son escalier"
+    resume: "Par précaution, la tribune en bois et son escalier sont fermés à toute personne, jusqu'à nouvel ordre, dans l'attente d'une expertise. Les offices et le reste de l'église ne sont pas concernés."
+    texte: |
+      <p>République française – Département du Cantal – Arrondissement de Mauriac – Commune de Trizac</p>
+      <p><strong>Arrêté n°&nbsp;AR_037_2026 portant interdiction temporaire d'accès à la tribune et à son escalier en bois dans l'église St&nbsp;Beauzire de la commune de Trizac</strong></p>
+      <p>Le maire de la commune de Trizac (Cantal),</p>
+      <p>Vu le code général des collectivités territoriales, notamment son article L.&nbsp;2212-2&nbsp;;</p>
+      <p>Vu les dispositions du code de la construction et de l'habitation relatives à la sécurité des établissements recevant du public&nbsp;;</p>
+      <p>Considérant que l'église communale comporte une tribune en bois au fond de l'église surplombant la nef, accessible par un escalier également en bois&nbsp;;</p>
+      <p>Considérant qu'aucune expertise technique récente permettant de garantir la solidité et la stabilité de ces ouvrages n'a été portée à la connaissance de la commune&nbsp;;</p>
+      <p>Considérant que la tribune est susceptible d'accueillir un nombre important de personnes de la commune mais également des autres communes relevant de la paroisse Saint-Luc du Nord-Cantal et que son utilisation pourrait présenter un risque pour leur sécurité en l'absence de vérification de sa résistance mécanique&nbsp;;</p>
+      <p>Considérant qu'il convient, par mesure de précaution et de prévention des risques, de prendre des dispositions immédiates dans l'attente d'un diagnostic technique approfondi,</p>
+      <p><strong>ARRÊTE&nbsp;:</strong></p>
+      <p><strong>Article 1.</strong> L'occupation de la tribune en bois située au fond de l'église communale de Trizac est interdit à toute personne, à compter de la publication du présent arrêté et jusqu'à nouvel ordre. Il en est de même de l'escalier en bois qui permet d'y accéder.</p>
+      <p><strong>Article 2.</strong> Cette interdiction est prise à titre conservatoire dans l'attente de la réalisation d'une expertise technique portant sur la solidité, la stabilité et la sécurité de la tribune et de son escalier.</p>
+      <p>Une signalisation et un dispositif matériel de condamnation de l'accès est mis en place afin d'assurer le respect de cette interdiction.</p>
+      <p><strong>Article 3.</strong> La présente interdiction ne fait pas obstacle à l'exercice du culte et à la tenue des différents offices au sein de l'église et à l'utilisation de la nef et des autres parties de l'édifice, sous réserve qu'elles ne présentent pas de risque particulier pour la sécurité du public.</p>
+      <p><strong>Article 4.</strong> Le présent arrêté est porté à la connaissance du prêtre affectataire chargé de faire respecter cette interdiction durant les offices et est affiché à proximité de l'accès à la tribune, au bas de l'escalier.</p>
+      <p><strong>Article 5.</strong> Monsieur le maire ainsi que les représentants du diocèse officiant au sein de l'église St&nbsp;Beauzire sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.</p>
+      <p>Fait à Trizac, le 18&nbsp;décembre&nbsp;2026. Serge Arnal, le maire de la commune de Trizac.</p>
+
+  - date: "2026-11-18"
+    type: avis
+    ancre: "vente-d-herbe-sur-pied-2027"
+    titre: "Vente d'herbe sur pied sur la commune de Trizac, saison 2027"
+    resume: "10 ha 47 a 27 ca de parcelles communales, à faucher entre le 15 avril et le 15 juillet 2027. Offres à remettre à la mairie, sous pli confidentiel, au plus tard le 4 janvier 2027 à 12 h."
+    texte: |
+      <p><strong>Avis de publicité – Vente d'herbe sur pied sur la commune de Trizac</strong></p>
+      <p>La commune de Trizac informe les personnes intéressées qu'elle envisage de procéder à la vente d'herbe sur pied provenant de parcelles communales, pour la saison&nbsp;2027.</p>
+      <p><strong>1. Parcelles concernées</strong></p>
+      <p>Superficie totale&nbsp;: 10&nbsp;ha 47&nbsp;a 27&nbsp;ca</p>
+      <p>I – Parcelles de la commune de Trizac&nbsp;:</p>
+      <ul>
+        <li>cadastrées C&nbsp;463, C&nbsp;464, C&nbsp;468a (2,5254&nbsp;ha, 3&nbsp;prés autour des bâtiments du haras)&nbsp;;</li>
+        <li>cadastrées C&nbsp;1189 (0,2908&nbsp;ha, à côté de Centraliment)&nbsp;;</li>
+        <li>cadastrée C&nbsp;856 (0,5957&nbsp;ha, sous l'ancienne gendarmerie)&nbsp;;</li>
+        <li>cadastrées F&nbsp;763, F&nbsp;765 (2,4948&nbsp;ha, station d'épuration)&nbsp;;</li>
+        <li>cadastrée C&nbsp;472 (1,0060&nbsp;ha, parcelle attenant au camping et au stade).</li>
+      </ul>
+      <p>II – Parcelles du CCAS&nbsp;:</p>
+      <ul>
+        <li>cadastrée F&nbsp;256&nbsp;a, F&nbsp;257, F&nbsp;258 (2,6030&nbsp;ha, La Chanal sous le cimetière)&nbsp;;</li>
+        <li>cadastrée F&nbsp;259 (0,9570&nbsp;ha, La Chanal côté route de Leybros).</li>
+      </ul>
+      <p><strong>2. Conditions de la vente</strong></p>
+      <p>La présente opération porte exclusivement sur la vente de l'herbe sur pied en vue de sa fauche et de sa récolte.</p>
+      <p>La récolte devra être effectuée par l'acquéreur, à ses frais et sous sa responsabilité, dans le respect des parcelles et des accès.</p>
+      <p><strong>Le pâturage des parcelles est strictement interdit.</strong></p>
+      <p>La vente est consentie uniquement pour la saison concernée. Elle ne pourra faire l'objet d'aucune reconduction tacite et ne confère à l'acquéreur aucun droit au maintien dans les lieux pour les années suivantes.</p>
+      <p>La présente vente d'herbe est consentie exclusivement pour la période allant du <strong>15&nbsp;avril au 15&nbsp;juillet&nbsp;2027</strong>.</p>
+      <p><strong>3. Présentation des offres</strong></p>
+      <p>Les personnes intéressées sont invitées à remettre une offre écrite indiquant le prix proposé pour l'ensemble des parcelles. La présente vente d'herbe est consentie au plus offrant avec un prix de base de <strong>500&nbsp;€</strong>.</p>
+      <p>Les offres devront parvenir sous plis confidentiels et portant la mention&nbsp;: <strong>«&nbsp;OFFRE – VENTE D'HERBE SUR PIED – NE PAS OUVRIR&nbsp;»</strong></p>
+      <p>Mairie de Trizac<br>15, place de la mairie<br>15400 Trizac</p>
+      <p>au plus tard le <strong>4&nbsp;janvier&nbsp;2027, à 12&nbsp;h</strong>.</p>
+      <p>Les enveloppes ne seront ouvertes qu'en séance de conseil municipal devant délibérer sur la vente d'herbe.</p>
+      <p>La commune se réserve la possibilité de ne donner aucune suite à la présente consultation si les offres reçues ne sont pas jugées satisfaisantes.</p>
+      <p><strong>4. Renseignements</strong></p>
+      <p>Tout renseignement complémentaire peut être obtenu auprès de la mairie de Trizac (<a href="mailto:mairie@trizac.fr">mairie@trizac.fr</a> ou <a href="tel:+33471786037">04&nbsp;71&nbsp;78&nbsp;60&nbsp;37</a>).</p>
+      <p>Fait à Trizac, le 18/11/2026. Le maire, Serge Arnal.</p>
+
+  - date: "2026-11-13"
+    type: arrete-prefectoral
+    numero: "2026-1742"
+    titre: "Exercice de la pêche en eau douce dans le Cantal"
+    resume: "En première catégorie, comme dans les cours d'eau de Trizac, la pêche est ouverte du deuxième samedi de mars au troisième dimanche de septembre inclus : du 13 mars au 19 septembre en 2027."
+    texte: |
+      <p><strong>Arrêté réglementaire permanent n°&nbsp;2026-1742 relatif à l'exercice de la pêche en eau douce</strong></p>
+      <p>Le préfet du Cantal, 13&nbsp;novembre&nbsp;2026. Extraits, pour les eaux de première catégorie. Le texte complet est affiché en mairie.</p>
+      <p><strong>Article 1 – Classement des cours d'eau.</strong> Sont classés en première catégorie (salmonidés dominants) tous les cours d'eau ou portions de cours d'eau et plans d'eau non classés en deuxième catégorie.</p>
+      <p><strong>Article 2 – Temps d'interdiction dans les eaux de la première catégorie.</strong> La pêche est interdite en dehors des temps d'ouverture fixés ainsi qu'il suit.</p>
+      <p>Ouverture générale&nbsp;: <strong>du deuxième samedi de mars au troisième dimanche de septembre inclus</strong>.</p>
+      <p>Ouvertures spécifiques&nbsp;:</p>
+      <ul>
+        <li>écrevisse&nbsp;: pêche interdite toute l'année (écrevisses à pattes rouges, des torrents, à pattes blanches et à pattes grêles)&nbsp;;</li>
+        <li>grenouilles rousse et verte&nbsp;: du premier samedi de juin au troisième dimanche de septembre inclus&nbsp;;</li>
+        <li>ombre commun&nbsp;: du troisième samedi de mai au troisième dimanche de septembre inclus&nbsp;;</li>
+        <li>brochet&nbsp;: du dernier samedi d'avril au troisième dimanche de septembre inclus&nbsp;;</li>
+        <li>saumon, truite de mer, anguilles&nbsp;: périodes fixées annuellement par arrêté ministériel.</li>
+      </ul>
+      <p><strong>Article 4 – Heures d'interdiction.</strong> La pêche ne peut s'exercer plus d'une demi-heure avant le lever du soleil, ni plus d'une demi-heure après son coucher, à l'exception de la pêche de la carpe.</p>
+      <p><strong>Article 5 – Tailles minimales.</strong> La taille minimum de capture des truites et du saumon de fontaine est fixée à 0,20&nbsp;m, à l'exception de portions de cours d'eau où elle est plus élevée (dont la Sumène en aval de sa confluence avec le Mars&nbsp;: 0,23&nbsp;m).</p>
+      <p><strong>Article 6 – Limitation des captures.</strong> Le nombre de captures de salmonidés est limité à 6 par jour et par pêcheur sur l'ensemble des cours d'eau et plans d'eau du département.</p>
+
+  - date: "2026-10-23"
+    type: arrete-municipal
+    numero: "AR_031_2026"
+    titre: "Cimetière : campagne d'information préalable sur les concessions funéraires"
+    resume: "Des panneaux sont posés sur les concessions qui paraissent à l'abandon, pour inviter les familles à contacter la mairie. Il ne s'agit ni d'un constat d'abandon, ni d'une décision de reprise."
+    texte: |
+      <p><strong>Arrêté n°&nbsp;AR_031_2026 portant organisation d'une campagne d'information préalable concernant des concessions funéraires susceptibles de faire l'objet d'une procédure de reprise</strong></p>
+      <p>Le maire de la commune de Trizac,</p>
+      <p>Vu le code général des collectivités territoriales, notamment ses articles L.&nbsp;2212-2, L.&nbsp;2223-13 à L.&nbsp;2223-18 et R.&nbsp;2223-12 à R.&nbsp;2223-23&nbsp;;</p>
+      <p>Vu l'information portée à l'ordre du jour du Conseil municipal du 23&nbsp;septembre&nbsp;2026&nbsp;;</p>
+      <p>Considérant qu'il appartient à la commune d'assurer la bonne gestion du cimetière communal et le respect des lieux de sépulture&nbsp;;</p>
+      <p>Considérant que certaines concessions funéraires présentent des signes apparents d'absence d'entretien depuis de nombreuses années ou de déshérence et qu'il convient, avant toute éventuelle procédure réglementaire, de rechercher l'identité des familles, ayants droit ou personnes chargées de leur entretien&nbsp;;</p>
+      <p>Considérant que cette démarche préventive vise à favoriser la prise de contact avec les familles et à les informer de la situation, sans préjuger de la qualification juridique des concessions concernées ni d'une éventuelle décision de reprise,</p>
+      <p><strong>ARRÊTE</strong></p>
+      <p><strong>Article 1 – Objet de la campagne.</strong> Une campagne d'information préalable est organisée au sein du cimetière communal de Trizac concernant les concessions funéraires présentant des signes apparents d'absence d'entretien depuis de nombreuses années ou de déshérence et susceptibles, sous réserve de vérifications, d'être concernées par une procédure de reprise pour état d'abandon.</p>
+      <p><strong>Article 2 – Pose des panneaux d'information.</strong> Des panneaux individuels seront apposés temporairement sur les sépultures concernées. Ces panneaux inviteront les familles, ayants droit ou personnes chargées de l'entretien à prendre contact avec la mairie de Trizac. Ils préciseront expressément que cette démarche constitue une information préalable et qu'elle ne vaut ni constat réglementaire d'abandon ni décision de reprise de la concession.</p>
+      <p><strong>Article 3 – Suivi de la campagne.</strong> La mairie établira un relevé des concessions concernées et consignera les dates de pose et de retrait des panneaux ainsi que les éventuelles prises de contact avec les familles.</p>
+      <p>Les informations recueillies permettront de vérifier la situation administrative des concessions et, le cas échéant, de préparer la procédure prévue par les dispositions du code général des collectivités territoriales.</p>
+      <p><strong>Article 4 – Absence de décision de reprise.</strong> La présente campagne d'information ne constitue pas l'engagement formel de la procédure réglementaire de constat d'abandon.</p>
+      <p>Toute procédure éventuelle de reprise devra faire l'objet des constatations, notifications, mesures de publicité et décisions prévues par les textes en vigueur.</p>
+      <p><strong>Article 5 – Exécution.</strong> Madame Isabelle Raynal, 3<sup>e</sup>&nbsp;adjointe au maire, est chargée du suivi du dossier de reprise de concessions funéraires et de coordonner cette campagne d'information, sous l'autorité du maire.</p>
+      <p>Le personnel communal pourra être sollicité pour la mise en place matérielle et le suivi des panneaux.</p>
+      <p><strong>Article 6 – Publicité et entrée en vigueur.</strong> Le présent arrêté sera publié et conservé en mairie conformément aux règles applicables aux actes de la commune et mis en ligne sur le site internet de la commune et l'application numérique [de la commune], concomitamment dans les rubriques «&nbsp;Infos et Alertes&nbsp;» et «&nbsp;Affichage légal&nbsp;».</p>
+      <p>Fait à Trizac, le 23&nbsp;octobre&nbsp;2026. Le maire, Serge Arnal.</p>
+
+  - date: "2026-06-19"
+    type: arrete-municipal
+    numero: "AR_013_2026"
+    titre: "Randonnée du bois du Fayet : passerelle interdite"
+    resume: "La passerelle qui enjambe le Marilhou, sur la randonnée « Bois du Fayet », est interdite d'accès jusqu'à nouvelle disposition, en raison d'un risque d'accident."
+    texte: |
+      <p>République française – Département du Cantal – Arrondissement de Mauriac – Commune de Trizac</p>
+      <p><strong>Arrêté n°&nbsp;AR_013_2026 portant accès interdit à la passerelle de l'itinéraire de petite randonnée intitulé «&nbsp;Bois du Fayet&nbsp;» sur la commune de Trizac</strong></p>
+      <p>Le maire,</p>
+      <p>Vu les articles L.&nbsp;2212-2, L.&nbsp;2213-1 et L.&nbsp;2213-2 du code général des collectivités territoriales&nbsp;;</p>
+      <p>Vu l'article L.&nbsp;361-1 du code de l'environnement&nbsp;;</p>
+      <p>Vu les articles L.161-1 à L.161-13 du code rural et de la pêche maritime&nbsp;;</p>
+      <p>Considérant que des accidents pourraient survenir si des personnes empruntaient l'accès de la passerelle de l'itinéraire de petite randonnée intitulé «&nbsp;Bois du Fayet&nbsp;» sur la commune de Trizac,</p>
+      <p><strong>Arrête&nbsp;:</strong></p>
+      <p><strong>Article 1<sup>er</sup>&nbsp;:</strong> Il est interdit d'emprunter, à compter de ce jour et ce, jusqu'à nouvelle disposition, la passerelle enjambant le ruisseau du Marilhou sur le chemin de petite randonnée intitulé «&nbsp;Bois du Fayet&nbsp;» inscrit au plan interdépartemental des itinéraires de promenade et de randonnée (P.D.I.P.R.).</p>
+      <p><strong>Article 2&nbsp;:</strong> Monsieur le maire, Monsieur le Président de la communauté de communes du Pays Gentiane, Monsieur le commandant de brigade de gendarmerie de Riom-ès-Montagnes, sont chargés, chacun en ce qui le concerne de l'exécution du présent arrêté qui sera affiché en mairie de Trizac.</p>
+      <p>Fait à Trizac, le 19&nbsp;juin&nbsp;2026. Serge Arnal.</p>
+
+  - date: "2023-06-09"
+    type: arrete-municipal
+    numero: "AR_2023_26"
+    titre: "Pistes de montagne : interdites aux poids lourds de plus de 19 tonnes"
+    resume: "L'interdiction vaut pour trois ans, renouvelables par tacite reconduction. Elle ne s'applique pas aux véhicules de secours."
+    pdf: "2023-06-13-arrete-poids-lourds-pistes-de-montagne.pdf"
+    texte: |
+      <p><strong>Arrêté AR_2023_26 portant interdiction de circulation des poids-lourds de plus de 19&nbsp;T sur les pistes de montagnes</strong></p>
+      <p>Vu le Code Général des Collectivités Territoriales, notamment les articles L.&nbsp;2122-21, L.2212-1, L.2212-2, L.2213-1, L.&nbsp;2213-2, L.&nbsp;2213-4 et L.2213-6, portant sur les dispositions générales relatives aux pouvoirs du Maire en matière de police&nbsp;;</p>
+      <p>Vu le Code de la Voirie Routière, notamment les articles L.141-2 et L.141-9&nbsp;;</p>
+      <p>Vu le Code de la Route et notamment les articles L.&nbsp;411-1, R.411-8, R.&nbsp;411-17, R.411-18, R.411-25 et R.411-26&nbsp;;</p>
+      <p>Vu la loi n°&nbsp;82.623 du 22&nbsp;juillet&nbsp;1982 complétant et modifiant la loi n°&nbsp;82-213 du 2&nbsp;mars&nbsp;1982, relatifs aux pouvoirs de police du Maire en matière de circulation et de stationnement&nbsp;;</p>
+      <p>Considérant que le Maire dans ses pouvoirs de police doit assurer à l'intérieur de l'agglomération la police de circulation et assurer ainsi la sécurité des usagers,</p>
+      <p>Considérant que le transit des véhicules d'un poids supérieur à 19&nbsp;tonnes génère une nuisance importante et que la structure de la chaussée ne permet pas la circulation de charges importantes, permettant ainsi de préserver l'état des pistes de montagnes actuelles,</p>
+      <p><strong>Arrête</strong></p>
+      <p><strong>Article 1<sup>er</sup>&nbsp;:</strong> La circulation des véhicules de transport dont le PTAC est supérieur à 19&nbsp;tonnes est interdite sur les pistes de montagnes de Trizac, celle-ci ne s'applique pas aux véhicules affectés aux services de secours.</p>
+      <p><strong>Article 2&nbsp;:</strong> Une signalisation réglementaire sera mise en place pour informer les usagers de ces dispositions qui prendront effet le jour de son installation pour une durée de 3&nbsp;ans renouvelable par tacite reconduction.</p>
+      <p><strong>Article 3&nbsp;:</strong> Les infractions au présent arrêté seront constatées par procès-verbal et poursuivies conformément à la règlementation en vigueur.</p>
+      <p><strong>Article 4&nbsp;:</strong> Monsieur le Maire, Monsieur le Commandant de la brigade de Gendarmerie de Riom-ès-Montagnes, sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté qui sera affiché en Mairie de Trizac.</p>
+      <p>Le 9&nbsp;juin&nbsp;2023. Le Maire, L.&nbsp;Toty.</p>
+
+  - date: "2023-03-22"
+    type: arrete-municipal
+    numero: "AR_2023_15"
+    titre: "Entretien et déneigement des trottoirs"
+    resume: "Chacun balaie les feuilles et, en temps de neige ou de gel, dégage la neige devant sa maison, sur le trottoir et jusqu'au caniveau."
+    pdf: "2023-03-23-arrete-trottoirs-deneigement.pdf"
+    texte: |
+      <p><strong>Arrêté AR_2023_15 prescrivant l'entretien et le déneigement des trottoirs</strong></p>
+      <p>Vu les articles L&nbsp;2212-2 et L&nbsp;2212-2-1 du code général des collectivités territoriales,</p>
+      <p>Vu l'article R&nbsp;610-5 du Code pénal qui prévoit que la violation des interdictions ou le manquement aux obligations édictées par les décrets et arrêtés de police sont punis de l'amende prévue pour les contraventions de la deuxième classe,</p>
+      <p>Vu le règlement sanitaire départemental,</p>
+      <p>Le Maire,</p>
+      <p>Considérant que l'entretien des voies publiques et des trottoirs est nécessaire pour maintenir la Commune dans un état constant de propreté et d'hygiène,</p>
+      <p>Considérant les dangers que représentent la neige et le verglas sur les voies et trottoirs communaux,</p>
+      <p>Que les mesures prises par les autorités ne peuvent donner des résultats satisfaisants qu'autant que les habitants concourent, en ce qui les concerne, à leur exécution et remplissent les obligations qui leur sont imposées dans l'intérêt de tous,</p>
+      <p>Considérant que dans ces conditions, le déneigement et le nettoiement des trottoirs peuvent être prescrits par arrêté de police aux riverains.</p>
+      <p><strong>ARRÊTE&nbsp;:</strong></p>
+      <p><strong>Article 1&nbsp;:</strong> En toute saison, les propriétaires ou locataires sont tenus de balayer les fleurs, feuilles, fruits provenant d'arbres à proximité plus ou moins immédiate, sur les trottoirs en veillant à ne pas obstruer les regards d'eaux pluviales.</p>
+      <p>L'entretien en état de propreté des avaloirs placés près des trottoirs pour l'écoulement des eaux pluviales est à la charge des propriétaires ou des locataires.</p>
+      <p><strong>Article 2&nbsp;:</strong> Dans les temps de neige ou de gelée, les propriétaires ou locataires sont tenus de balayer la neige devant leurs maisons, sur les trottoirs jusqu'au caniveau, en dégageant celui-ci autant que possible.</p>
+      <p>Il est à noter qu'une couverture sans dispositif d'arrêt de neige peut s'avérer dangereux, peut engager la responsabilité de chacun.</p>
+      <p><strong>Article 3&nbsp;:</strong> Les infractions au présent arrêté sont constatées et poursuivies conformément aux lois.</p>
+      <p>Ampliation du présent arrêté sera transmise au contrôle de légalité, à Monsieur le Commandant de brigade de Gendarmerie de Riom/Condat.</p>
+      <p>Le 22&nbsp;mars&nbsp;2023. Le Maire, L.&nbsp;Toty.</p>

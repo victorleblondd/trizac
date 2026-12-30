@@ -1,0 +1,9 @@
+{%- comment -%}
+  Lien avec une flèche. La flèche reste collée au dernier mot quand le lien passe à la ligne.
+  Paramètres : url (« /page/#ancre », « #ancre » ou « https://… »), texte
+{%- endcomment -%}
+{%- assign _debut = include.url | slice: 0 -%}
+{%- assign _icone = "fleche" -%}
+{%- if include.url contains "://" -%}{%- assign _icone = "externe" -%}{%- endif -%}
+{%- assign _mots = include.texte | split: " " -%}
+<a class="lien-fleche" href="{% if _debut == '/' %}{{ include.url | relative_url }}{% else %}{{ include.url }}{% endif %}"{% if _icone == "externe" %} rel="noopener"{% endif %}>{% for _mot in _mots %}{% if forloop.last %}<span class="sans-retour">{{ _mot }}{% include icone.html nom=_icone %}</span>{% else %}{{ _mot }} {% endif %}{% endfor %}</a>

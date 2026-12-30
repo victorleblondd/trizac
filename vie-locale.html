@@ -1,0 +1,164 @@
+---
+title: "Vie locale"
+permalink: /vie-locale/
+chapo: "Les rendez-vous, les commerces du bourg, les fromages et les artisans, une vingtaine d'associations, la salle des fêtes et les sapeurs-pompiers."
+description: "Vie locale à Trizac : agenda, commerces et leurs horaires, producteurs de cantal et de salers, artisans, associations, location de la salle des fêtes, marchés d'été et sapeurs-pompiers volontaires."
+---
+{%- assign m = site.data.mairie -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#agenda">Rendez-vous</a></li>
+    <li><a href="#commerces">Commerces</a></li>
+    <li><a href="#producteurs">Producteurs et artisans</a></li>
+    <li><a href="#associations">Associations</a></li>
+    <li><a href="#salle">Salle des fêtes</a></li>
+    <li><a href="#pompiers">Sapeurs-pompiers</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="agenda" aria-labelledby="titre-agenda">
+  <h2 id="titre-agenda" class="titre-decore">Les prochains rendez-vous</h2>
+  <p class="bloc-intro">Les rendez-vous de la commune et des associations. Vous organisez un événement à Trizac&nbsp;? Faites-le savoir à la mairie.</p>
+  {% include agenda.html %}
+  <div class="panneau panneau--accent bloc-suite">
+    <h3>Les rendez-vous de l'été</h3>
+    <p>Le marché du terroir et de l'artisanat s'installe le vendredi place de la Mairie (en 2026, du 10&nbsp;juillet au 7&nbsp;août). Le comité des fêtes organise la fête du pain à Cheyrouse, fin juillet, et les festivités du 15&nbsp;août.</p>
+  </div>
+</section>
+
+<section class="bloc" id="commerces" aria-labelledby="titre-commerces">
+  <h2 id="titre-commerces" class="titre-decore">Commerces et services</h2>
+  <p class="bloc-intro">À Trizac, tous les commerces du quotidien sont dans le bourg&nbsp;: on y fait ses courses à pied.</p>
+  <div class="grille-3 liste-commerces">
+    {%- for c in site.data.commerces %}
+    <article class="panneau commerce">
+      <p class="surtitre">{{ c.type }}</p>
+      <h3>{{ c.nom }}</h3>
+      <p>{{ c.adresse }}<br><a href="tel:+33{{ c.telephone | remove: ' ' | slice: 1, 9 }}">{{ c.telephone | replace: " ", "&nbsp;" }}</a></p>
+      {%- if c.horaires %}
+      {%- capture horaires %}{{ c.horaires }}.{% endcapture %}
+      <p>{% include typo.html texte=horaires %}</p>
+      {%- endif %}
+      {%- if c.detail %}
+      <p>{% include typo.html texte=c.detail %}</p>
+      {%- endif %}
+      {%- if c.site %}
+      <p><a href="{{ c.site }}" rel="noopener">{{ c.site | remove: "https://www." }}</a></p>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+  </div>
+  <p class="note bloc-suite">La <a href="{{ '/vie-pratique/' | relative_url }}#sante">pharmacie, le cabinet infirmier et le vétérinaire</a> et les <a href="{{ '/vie-pratique/' | relative_url }}#transport">taxis</a> sont sur la page Vie pratique&nbsp;; l'<a href="{{ '/mairie/' | relative_url }}#agence-postale">agence postale</a>, sur la page Mairie. Les horaires peuvent changer&nbsp;: en cas de doute, appelez.</p>
+</section>
+
+<section class="bloc" id="producteurs" aria-labelledby="titre-producteurs">
+  <h2 id="titre-producteurs" class="titre-decore">Producteurs et artisans</h2>
+  <div class="grille-2">
+    <div class="panneau">
+      <h3>Cantal, salers et tome</h3>
+      <p>Ici, les vaches sont plus nombreuses que les habitants. Plusieurs fermes fabriquent ou affinent leurs fromages&nbsp;: appelez avant de passer.</p>
+      <ul class="liste-simple">
+        <li><strong>GAEC AG Galvaing</strong>, 15 rue des Champcourts&nbsp;: cantal fermier AOP, salers AOP, tome fraîche et beurre. <a href="tel:+33630973931">06&nbsp;30&nbsp;97&nbsp;39&nbsp;31</a></li>
+        <li><strong>GAEC des Champs</strong>, Chavaroche&nbsp;: cantal et salers. <a href="tel:+33471786053">04&nbsp;71&nbsp;78&nbsp;60&nbsp;53</a></li>
+        <li><strong>GAEC du Marilhou</strong>, Chavaroche&nbsp;: cantal, salers et tome. <a href="tel:+33471786159">04&nbsp;71&nbsp;78&nbsp;61&nbsp;59</a></li>
+        <li><strong>GAEC du Couderc</strong>, Le Couderc&nbsp;: fromage fermier et salers. <a href="tel:+33471786360">04&nbsp;71&nbsp;78&nbsp;63&nbsp;60</a></li>
+        <li><strong>Ferme Veschambre</strong>, Cheyrouse&nbsp;: cantal et salers. <a href="tel:+33471783053">04&nbsp;71&nbsp;78&nbsp;30&nbsp;53</a></li>
+      </ul>
+    </div>
+    <div class="panneau">
+      <h3>Artisans et entreprises</h3>
+      <ul class="liste-simple">
+        <li><strong>Petit Dumas</strong>&nbsp;: charpente, bardage, couverture, zinguerie. <a href="tel:+33674444479">06&nbsp;74&nbsp;44&nbsp;44&nbsp;79</a></li>
+        <li><strong>Charpente et constructions bois</strong>, Saignemonteil. <a href="tel:+33651677807">06&nbsp;51&nbsp;67&nbsp;78&nbsp;07</a></li>
+        <li><strong>Gentiane Construction</strong>&nbsp;: maçonnerie. <a href="tel:+33471780502">04&nbsp;71&nbsp;78&nbsp;05&nbsp;02</a></li>
+        <li><strong>Lacombe BTP</strong>&nbsp;: bâtiment et travaux publics. <a href="tel:+33471781988">04&nbsp;71&nbsp;78&nbsp;19&nbsp;88</a></li>
+        <li><strong>Électricité Pierre Julien</strong>&nbsp;: électricité, plomberie, chauffage. <a href="tel:+33678006230">06&nbsp;78&nbsp;00&nbsp;62&nbsp;30</a></li>
+        <li><strong>Daniel Chabaud</strong>&nbsp;: rénovation, électricité, plomberie, maçonnerie, serrurerie. <a href="tel:+33672824556">06&nbsp;72&nbsp;82&nbsp;45&nbsp;56</a></li>
+        <li><strong>Atelier Dumas</strong>, Laurichesse&nbsp;: décoration, aménagement intérieur, isolation. <a href="tel:+33688945941">06&nbsp;88&nbsp;94&nbsp;59&nbsp;41</a></li>
+        <li><strong>Saule qui peut</strong>, Saignemonteil&nbsp;: atelier de vannerie. <a href="tel:+33628491225">06&nbsp;28&nbsp;49&nbsp;12&nbsp;25</a></li>
+        <li><strong>Agathe Martin</strong>&nbsp;: création de sites et d'applications web.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note bloc-suite">Liste publiée par la mairie. Vous exercez une activité à Trizac et souhaitez y figurer&nbsp;? Contactez la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
+</section>
+
+<section class="bloc" id="associations" aria-labelledby="titre-associations">
+  <h2 id="titre-associations" class="titre-decore">Les associations</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Fêtes, culture et patrimoine</h3>
+      <ul class="liste-simple">
+        <li><strong>Comité des fêtes</strong>&nbsp;: les fêtes et les manifestations de la commune</li>
+        <li><strong>Association trizacoise du patrimoine</strong>&nbsp;: la mise en valeur du patrimoine</li>
+        <li><strong>École de dessin du Cantal</strong>&nbsp;: dessin et bande dessinée</li>
+        <li><strong>Marché du terroir et artisanal</strong></li>
+        <li><strong>Comice agricole</strong>&nbsp;: le concours des vaches salers</li>
+      </ul>
+    </div>
+    <div class="panneau">
+      <h3>Sports et nature</h3>
+      <ul class="liste-simple">
+        <li><strong>Association sportive trizacoise</strong>&nbsp;: football</li>
+        <li><strong>Trizac Pétanque</strong></li>
+        <li><strong>Gentiane Rando</strong> et <strong>Trizac Rando Avenir+</strong>&nbsp;: randonnée</li>
+        <li><strong>Vive mon corps&nbsp;! Proxygym</strong>&nbsp;: gymnastique et détente</li>
+        <li><strong>Association sportive de tir</strong></li>
+        <li><strong>Moto Loisirs</strong>&nbsp;: sorties et concours de moto</li>
+        <li><strong>Association hippique rurale</strong>&nbsp;: les propriétaires de chevaux</li>
+        <li><strong>ACCA</strong>&nbsp;: la chasse communale</li>
+      </ul>
+    </div>
+    <div class="panneau">
+      <h3>Familles, entraide et engagement</h3>
+      <ul class="liste-simple">
+        <li><strong>Familles rurales</strong>&nbsp;: centre de loisirs, gym, ateliers de cuisine, sorties</li>
+        <li><strong>Les Bleuets trizacois</strong>&nbsp;: les parents d'élèves</li>
+        <li><strong>Amicale des sapeurs-pompiers</strong></li>
+        <li><strong>FNACA</strong>&nbsp;: les anciens combattants d'Algérie</li>
+        <li><strong>Vent des planèzes de Trizac</strong>&nbsp;: la vigilance sur les projets éoliens</li>
+      </ul>
+    </div>
+  </div>
+  <div class="panneau panneau--info bloc-suite">
+    <h3>Contacter une association</h3>
+    <p>La mairie transmet leurs coordonnées, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>. Celles qui souhaitent présenter leurs activités sur ce site peuvent s'adresser à la mairie.</p>
+  </div>
+</section>
+
+<section class="bloc" id="salle" aria-labelledby="titre-salle">
+  <h2 id="titre-salle" class="titre-decore">La salle des fêtes</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Au cœur du bourg, rue du Centre, la salle polyvalente accueille les fêtes de famille, les réunions et les spectacles. Elle est accessible aux personnes à mobilité réduite.</p>
+      <ul class="liste-coches">
+        <li>une grande salle de 133&nbsp;m² et une scène de 29&nbsp;m²&nbsp;;</li>
+        <li>une cuisine et un coin bar&nbsp;;</li>
+        <li>30&nbsp;tables et 120&nbsp;chaises&nbsp;;</li>
+        <li>le chauffage, l'éclairage de scène et une sonorisation.</li>
+      </ul>
+      <p>Pour connaître les disponibilités et réserver, contactez la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+    </div>
+    <div class="panneau">
+      <h3>Tarifs de location</h3>
+      <p class="tarif"><span class="chiffre-cle">180&nbsp;€</span> pour les habitants de la commune</p>
+      <p class="tarif"><span class="chiffre-cle">200&nbsp;€</span> pour les autres</p>
+      <p class="note bloc-suite">Une caution de 350&nbsp;€ et une attestation de responsabilité civile sont demandées. Le paiement se fait par chèque.</p>
+      <p class="note">Salle fermée jusqu'au 8&nbsp;janvier&nbsp;2027 inclus, pour la rénovation du parquet.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="pompiers" aria-labelledby="titre-pompiers">
+  <h2 id="titre-pompiers" class="titre-decore">Les sapeurs-pompiers volontaires</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Les sapeurs-pompiers de Trizac interviennent 70 à 80&nbsp;fois par an, à Trizac, au Monteil, à Moussages et à Auzers. Ils prêtent aussi main-forte aux centres voisins, notamment à Riom-ès-Montagnes.</p>
+      <p>Leur équipement&nbsp;: un camion d'incendie, une ambulance de secours et un véhicule tout-terrain.</p>
+    </div>
+    <div class="panneau panneau--accent">
+      <h3>Ils ont besoin de vous</h3>
+      <p>Le centre de Trizac recrute&nbsp;: devenez sapeur-pompier volontaire et recevez la formation officielle. Renseignez-vous auprès du centre ou de la mairie.</p>
+    </div>
+  </div>
+</section>

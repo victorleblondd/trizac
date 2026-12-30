@@ -1,0 +1,40 @@
+# =====================================================================
+#  AGENDA : LES PROCHAINS RENDEZ-VOUS
+#  Dans l'ordre chronologique (le plus proche en haut).
+#  Un rendez-vous disparaît tout seul du site le lendemain de son dernier jour.
+#  La rubrique « À ne pas manquer » de l'accueil n'apparaît que s'il y a des rendez-vous à venir.
+#
+#  - date: "AAAA-MM-JJ"          premier jour
+#    fin: "AAAA-MM-JJ"           facultatif : dernier jour (si plusieurs jours)
+#    quand: "Samedi 17 octobre"  la date, telle qu'elle s'affiche
+#    heure: "14 h"               facultatif
+#    titre: "Nom du rendez-vous"
+#    detail: "Une phrase."       facultatif
+#    lieu: "Place de l'Église"   facultatif
+#    lien: "/vie-locale/"        facultatif : page du site qui en parle
+#
+#  Quand il n'y a plus aucun rendez-vous, remplacer toute la liste par une ligne :  []
+# =====================================================================
+
+- date: "2027-01-04"
+  quand: "Lundi 4 janvier"
+  heure: "avant 12&nbsp;h"
+  titre: "Vente d'herbe sur pied : dernier jour pour les offres"
+  detail: "Offre écrite, sous pli confidentiel, pour l'ensemble des parcelles communales."
+  lieu: "Mairie de Trizac"
+  lien: "/affichage-legal/#vente-d-herbe-sur-pied-2027"
+
+- date: "2027-01-09"
+  quand: "Samedi 9 janvier"
+  titre: "Repas annuel des aînés"
+  detail: "Pour les habitants de plus de 65 ans : un menu festif et des animations. Des invitations individuelles sont envoyées fin décembre."
+  lieu: "Salle des fêtes"
+  lien: "/infos-alertes/#2026-11-26-repas-des-aines-le-samedi-9-janvier-2027"
+
+- date: "2027-01-10"
+  quand: "Dimanche 10 janvier"
+  heure: "11&nbsp;h"
+  titre: "Cérémonie des vœux 2027"
+  detail: "Tous les habitants sont invités. La municipalité y honorera des Trizacoises et des Trizacois qui se sont illustrés en 2026."
+  lieu: "Salle des fêtes"
+  lien: "/infos-alertes/#2026-12-30-voeux-2027-tous-les-habitants-invites-le-dimanche-10-janvier"

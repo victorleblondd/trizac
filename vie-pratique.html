@@ -1,0 +1,241 @@
+---
+title: "Vie pratique"
+permalink: /vie-pratique/
+chapo: "Urgences et santé, eau, déchets, neige et voisinage, école, transport et fibre optique&nbsp;: les informations utiles au quotidien."
+description: "Vie pratique à Trizac : numéros d'urgence, pharmacie, cabinet infirmier, défibrillateurs, eau potable, tri, bennes et encombrants, déneigement, bruit, école et cantine, car et transport à la demande, fibre optique."
+---
+{%- assign m = site.data.mairie -%}
+{%- assign s = site.data.secheresse -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#sante">Urgences et santé</a></li>
+    <li><a href="#eau">Eau potable</a></li>
+    {%- if s.actif %}
+    <li><a href="#secheresse">Sécheresse</a></li>
+    {%- endif %}
+    <li><a href="#dechets">Déchets</a></li>
+    <li><a href="#voisinage">Neige et voisinage</a></li>
+    <li><a href="#ecole">École et enfance</a></li>
+    <li><a href="#transport">Transport</a></li>
+    <li><a href="#fibre">Fibre optique</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="sante" aria-labelledby="titre-sante">
+  <h2 id="titre-sante" class="titre-decore">Urgences et santé</h2>
+  <ul class="urgences" aria-label="Numéros d'urgence">
+    <li><a href="tel:112"><span class="urgence-numero">112</span><span>Appel d'urgence européen</span></a></li>
+    <li><a href="tel:15"><span class="urgence-numero">15</span><span>SAMU</span></a></li>
+    <li><a href="tel:18"><span class="urgence-numero">18</span><span>Pompiers</span></a></li>
+    <li><a href="tel:17"><span class="urgence-numero">17</span><span>Gendarmerie</span></a></li>
+  </ul>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Pharmacie Courtes</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>7 rue du Centre, Trizac</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471786013">04 71 78 60 13</a></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du mardi au vendredi, <span class="sans-retour">9&nbsp;h&nbsp;–&nbsp;12&nbsp;h</span> et <span class="sans-retour">14&nbsp;h&nbsp;30&nbsp;–&nbsp;19&nbsp;h</span>&nbsp;; le samedi, <span class="sans-retour">9&nbsp;h&nbsp;–&nbsp;12&nbsp;h</span>&nbsp;; deux lundis sur trois, <span class="sans-retour">14&nbsp;h&nbsp;30&nbsp;–&nbsp;19&nbsp;h</span></span></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Cabinet infirmier</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>9 place de la Mairie, Trizac</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33680138616">06 80 13 86 16</a></p>
+      </div>
+      <p>Pour les autres professionnels de santé, consultez l'<a href="https://annuairesante.ameli.fr/" rel="noopener">annuaire santé de l'Assurance maladie</a>.</p>
+    </div>
+    <div class="panneau">
+      <h3>Maisons médicales</h3>
+      <ul class="liste-simple">
+        <li>Maison de santé de Riom-ès-Montagnes, 14 rue des Docteurs-Roche&nbsp;: <a href="tel:+33471780014">04 71 78 00 14</a></li>
+        <li>Maison médicale de Saignes&nbsp;: <a href="tel:+33471406100">04 71 40 61 00</a></li>
+      </ul>
+      <p class="note">La nuit, le week-end et les jours fériés, appelez le 15.</p>
+    </div>
+    <div class="panneau panneau--accent" id="defibrillateurs">
+      <h3>Défibrillateurs</h3>
+      <p>Un défibrillateur est installé à la salle des fêtes, rue du Centre (salle fermée pour travaux jusqu'au 8&nbsp;janvier).</p>
+      <p>Trois autres seront mis en service <strong>en janvier&nbsp;2027</strong>&nbsp;: au stand de tir, à côté du garage communal&nbsp;; à l'école&nbsp;; au local des chasseurs, près du terrain de football.</p>
+    </div>
+    <div class="panneau">
+      <h3>Gendarmerie de Riom-ès-Montagnes</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>2 rue Georges-Bataille</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471780751">04 71 78 07 51</a></p>
+      </div>
+      <p class="note">En cas d'urgence, appelez le 17.</p>
+    </div>
+    <div class="panneau">
+      <h3>Autres numéros utiles</h3>
+      <ul class="liste-simple">
+        <li><a href="tel:3237"><strong>3237</strong></a>&nbsp;: pharmacie de garde</li>
+        <li><a href="tel:114"><strong>114</strong></a>&nbsp;: urgence par SMS, pour les personnes sourdes ou malentendantes</li>
+        <li><a href="tel:+33472116911"><strong>04 72 11 69 11</strong></a>&nbsp;: centre antipoison de Lyon</li>
+        <li><a href="tel:+33471786050"><strong>04 71 78 60 50</strong></a>&nbsp;: vétérinaire, 1 route de Riom, à Trizac, sur rendez-vous</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="eau" aria-labelledby="titre-eau">
+  <h2 id="titre-eau" class="titre-decore">Eau potable</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>L'eau potable est distribuée par le syndicat des eaux du Font Marilhou, qui réunit quatorze communes. À Trizac, elle vient de deux réseaux&nbsp;: Font Marilhou et Chamblat.</p>
+      <h3>Les derniers contrôles faits à Trizac</h3>
+      <ul>
+        <li><strong>réseau de Chamblat</strong>, le 1<sup>er</sup>&nbsp;septembre&nbsp;2026&nbsp;: «&nbsp;Eau de qualité sanitaire satisfaisante.&nbsp;»&nbsp;;</li>
+        <li><strong>réseau du Font Marilhou</strong>, le 8&nbsp;octobre&nbsp;2025&nbsp;: «&nbsp;Eau de qualité sanitaire satisfaisante.&nbsp;»</li>
+      </ul>
+      <p>Des prélèvements plus récents ont lieu dans les autres communes du réseau.</p>
+      <p>{% include lien.html url="https://orobnat.sante.gouv.fr/orobnat/afficherPage.do?methode=menu&amp;usd=AEP&amp;idRegion=84" texte="Tous les résultats, sur le site du ministère de la Santé" %}</p>
+      <p>Une fuite, une coupure ou une eau trouble&nbsp;? Appelez le syndicat des eaux, à Ydes, au <a href="tel:+33471408120">04&nbsp;71&nbsp;40&nbsp;81&nbsp;20</a>, ou la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
+    </div>
+    <div class="panneau{% if s.actif %} panneau--alerte{% else %} panneau--info{% endif %}">
+      <h3>Sécheresse et usages de l'eau</h3>
+      {%- if s.actif %}
+      <p>Trizac est placée au <strong>{{ s.niveau_libelle }}</strong> sécheresse ({{ s.arrete }}).</p>
+      <p>{% include lien.html url="#secheresse" texte="Les mesures en vigueur" %}</p>
+      {%- else %}
+      <p>Aucune restriction des usages de l'eau n'est en vigueur pour la commune. En période de sécheresse, le préfet peut limiter l'arrosage, le remplissage des piscines ou le lavage des véhicules&nbsp;: la mairie en informe les habitants.</p>
+      <p>Les mesures applicables à votre adresse&nbsp;: <a href="https://vigieau.gouv.fr/" rel="noopener"><strong>vigieau.gouv.fr</strong></a>, le site officiel de l'État.</p>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+{%- if s.actif %}
+<section class="bloc" id="secheresse" aria-labelledby="titre-secheresse">
+  <h2 id="titre-secheresse" class="titre-decore">Sécheresse&nbsp;: restrictions des usages de l'eau</h2>
+  <div class="panneau panneau--alerte">
+    <p class="mise-en-avant">Trizac est placée au {{ s.niveau_libelle }} sécheresse ({{ s.arrete }}).</p>
+    <p>Les restrictions peuvent évoluer. Toutes les mesures qui s'appliquent à votre adresse sont détaillées sur <a href="https://vigieau.gouv.fr/" rel="noopener">vigieau.gouv.fr</a>, le site officiel de l'État. Plus d'informations sur <a href="https://www.cantal.gouv.fr" rel="noopener">cantal.gouv.fr</a>.</p>
+  </div>
+</section>
+{%- endif %}
+
+<section class="bloc" id="dechets" aria-labelledby="titre-dechets">
+  <h2 id="titre-dechets" class="titre-decore">Déchets</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Trier</h3>
+      <p>Les conteneurs de tri sont sur le parking du nouveau cimetière et rue des Tiolets&nbsp;:</p>
+      <ul>
+        <li><strong>verre</strong>&nbsp;: bouteilles, pots et bocaux&nbsp;;</li>
+        <li><strong>papier</strong>&nbsp;: journaux, magazines, prospectus, papiers&nbsp;;</li>
+        <li><strong>emballages</strong>&nbsp;: emballages en plastique, sacs en papier, cartonnettes et autres emballages recyclables.</li>
+      </ul>
+    </div>
+    <div class="panneau">
+      <h3>Déchets verts et ferraille</h3>
+      <p>Deux bennes sont à votre disposition près du stade de football&nbsp;: une pour les déchets végétaux, une pour la ferraille.</p>
+      <p class="note">Déposer ou brûler des déchets sur l'espace public est interdit et passible d'une amende, qui peut atteindre 15&nbsp;000&nbsp;€.</p>
+    </div>
+    <div class="panneau">
+      <h3>Encombrants à domicile</h3>
+      <p>Réservée aux personnes âgées sans moyen de transport, la collecte a lieu une fois par trimestre, le premier mardi du mois concerné. Par foyer, un appareil électroménager et deux meubles au maximum.</p>
+      <p>Il faut s'inscrire à la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
+    </div>
+  </div>
+  <div class="panneau panneau--info bloc-suite">
+    <h3>Déchetterie de Riom-ès-Montagnes</h3>
+    <div class="coordonnees">
+      <p>{% include icone.html nom="lieu" %}<span>Lieu-dit Roches Hautes, 15400 Riom-ès-Montagnes</span></p>
+      <p>{% include icone.html nom="telephone" %}<a href="tel:+33471783583">04 71 78 35 83</a></p>
+      <p>{% include icone.html nom="horloge" %}<span>Le lundi, <span class="sans-retour">10&nbsp;h&nbsp;–&nbsp;12&nbsp;h</span> et <span class="sans-retour">14&nbsp;h&nbsp;–&nbsp;17&nbsp;h</span>&nbsp;; du mardi au samedi, <span class="sans-retour">9&nbsp;h&nbsp;–&nbsp;12&nbsp;h</span> et <span class="sans-retour">14&nbsp;h&nbsp;–&nbsp;17&nbsp;h</span></span></p>
+    </div>
+    <p class="note">Les horaires changent en été. En cas de doute, appelez avant de vous déplacer.</p>
+  </div>
+</section>
+
+<section class="bloc" id="voisinage" aria-labelledby="titre-voisinage">
+  <h2 id="titre-voisinage" class="titre-decore">Neige et voisinage</h2>
+  <div class="grille-2">
+    <div class="panneau panneau--accent">
+      <h3>Quand il neige</h3>
+      <p>Propriétaire ou locataire, chacun balaie la neige devant sa maison, sur le trottoir et jusqu'au caniveau, qu'il faut dégager autant que possible. En toute saison, chacun balaie aussi les feuilles, sans boucher les regards d'eaux pluviales.</p>
+      <p>Pensez au toit&nbsp;: sans dispositif d'arrêt de neige, il peut être dangereux pour les passants.</p>
+      <p>{% include lien.html url="/affichage-legal/#ar-2023-15" texte="L'arrêté sur le déneigement des trottoirs" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>Bricolage et jardinage</h3>
+      <p>Les travaux bruyants sont possibles&nbsp;:</p>
+      <ul class="liste-simple">
+        <li><strong>du lundi au vendredi</strong>, de 8&nbsp;h&nbsp;30 à 12&nbsp;h et de 14&nbsp;h à 19&nbsp;h&nbsp;30</li>
+        <li><strong>le samedi</strong>, de 9&nbsp;h à 12&nbsp;h et de 14&nbsp;h&nbsp;30 à 19&nbsp;h</li>
+        <li><strong>le dimanche et les jours fériés</strong>, de 10&nbsp;h à 12&nbsp;h</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="ecole" aria-labelledby="titre-ecole">
+  <h2 id="titre-ecole" class="titre-decore">École et enfance</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>L'école publique de Trizac accueille les enfants en maternelle et en élémentaire. La commune assure la cantine et la garderie&nbsp;: depuis le 1<sup>er</sup>&nbsp;novembre&nbsp;2026, elles peuvent se régler par prélèvement automatique, le 10 de chaque mois. Pour une inscription, adressez-vous à la mairie.</p>
+      <p>L'association Familles rurales propose un centre de loisirs, et Les Bleuets trizacois réunissent les parents d'élèves.</p>
+      <p>Le collège public est à Riom-ès-Montagnes, à 13&nbsp;kilomètres.</p>
+      <p>{% include lien.html url="/vie-locale/#associations" texte="Les associations" %}</p>
+    </div>
+    <div class="pile">
+      <div class="panneau">
+        <h3>École publique de Trizac</h3>
+        <div class="coordonnees">
+          <p>{% include icone.html nom="lieu" %}<span>Le Bourg, 15400 Trizac</span></p>
+          <p>{% include icone.html nom="telephone" %}<a href="tel:+33471786181">04 71 78 61 81</a></p>
+        </div>
+      </div>
+      <div class="panneau">
+        <h3>Collège Georges-Bataille</h3>
+        <div class="coordonnees">
+          <p>{% include icone.html nom="lieu" %}<span>5 rue du 8-Mai-1945<br>15400 Riom-ès-Montagnes</span></p>
+          <p>{% include icone.html nom="telephone" %}<a href="tel:+33471780504">04 71 78 05 04</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="transport" aria-labelledby="titre-transport">
+  <h2 id="titre-transport" class="titre-decore">Transport</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Transport à la demande</h3>
+      <p>La communauté de communes vous emmène de votre domicile à Riom-ès-Montagnes&nbsp;: <strong>3&nbsp;€ l'aller, 5&nbsp;€ l'aller-retour</strong>. Réservez au plus tard la veille, avant 18&nbsp;h, auprès du transporteur.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<span>Transporteur&nbsp;: <a href="tel:+33471402504">04 71 40 25 04</a></span></p>
+        <p>{% include icone.html nom="info" %}<span>Renseignements&nbsp;: <a href="tel:+33471782149">04 71 78 21 49</a></span></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Car de la Région, ligne C33</h3>
+      <p>La ligne relie Riom-ès-Montagnes à Mauriac. À Trizac, le car s'arrête devant le restaurant Le Garage, route de Mauriac.</p>
+      <p>{% include lien.html url="https://www.laregionvoustransporte.fr" texte="Horaires et tarifs, sur laregionvoustransporte.fr" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>Taxis</h3>
+      <p>Deux entreprises de taxi travaillent à Trizac, 7&nbsp;jours sur&nbsp;7 et 24&nbsp;heures sur&nbsp;24.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<span>Taxi Damien&nbsp;: <a href="tel:+33673435616">06 73 43 56 16</a></span></p>
+        <p>{% include icone.html nom="telephone" %}<span>Taxi Lavialle et Bonhoure, sur réservation&nbsp;: <a href="tel:+33471691602">04 71 69 16 02</a></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="fibre" aria-labelledby="titre-fibre">
+  <h2 id="titre-fibre" class="titre-decore">Fibre optique</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Le réseau public de fibre optique d'Auvergne Très Haut Débit, porté par la Région Auvergne-Rhône-Alpes, dessert le Cantal. Pour savoir si votre logement peut être raccordé, consultez la carte de la fibre, puis contactez l'opérateur de votre choix&nbsp;: il s'occupe des démarches.</p>
+      <p>{% include lien.html url="https://www.auvergne-numerique.fr/carte-fibre-v2/" texte="La carte de la fibre d'Auvergne Numérique" %}</p>
+    </div>
+    <div class="panneau panneau--accent">
+      <h3>Adresse refusée par l'opérateur&nbsp;?</h3>
+      <p>Sur la carte de la fibre, repérez votre maison, cliquez sur son point, puis sur «&nbsp;+&nbsp;infos&nbsp;», et notez la référence qui commence par <strong>IMB/</strong>&nbsp;: donnez-la à l'opérateur, en précisant que l'adresse enregistrée est inexacte.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,116 @@
+# Conseil municipal élu le 15 mars 2026 (onze conseillers).
+# Sources : Répertoire national des élus (ministère de l'Intérieur), consulté le 29 décembre 2026,
+# et les listes, procès-verbaux et adresses électroniques publiés par la mairie (orthographe des noms).
+
+election: "15 mars 2026"
+installation: "20 mars 2026"
+
+maire:
+  nom: "Serge Arnal"
+  fonction: "Maire"
+  courriel: "serge.arnal@trizac.fr"
+
+adjoints:
+  - nom: "Marie Robert"
+    fonction: "1re adjointe"
+    courriel: "marie.robert@trizac.fr"
+  - nom: "Thomas Dutertre"
+    fonction: "2e adjoint"
+    courriel: "thomas.dutertre@trizac.fr"
+  - nom: "Isabelle Raynal"
+    fonction: "3e adjointe"
+    courriel: "isabelle.raynal@trizac.fr"
+
+# Ordre alphabétique
+conseillers:
+  - nom: "Laurie Agnello"
+    courriel: "laurie.agnello@trizac.fr"
+  - nom: "Philippe Chaudière"
+    courriel: "philippe.chaudiere@trizac.fr"
+  - nom: "Jean-Louis Colombier"
+    courriel: "jean-louis.colombier@trizac.fr"
+  - nom: "Alexis Hautier"
+    courriel: "alexis.hautier@trizac.fr"
+  - nom: "Rozenn de Larouzière"
+    courriel: "rozenn.delarouziere@trizac.fr"
+  - nom: "Marie Picard"
+    courriel: "marie.picard@trizac.fr"
+  - nom: "Jean-Luc Vergeade"
+    courriel: "jean-luc.vergeade@trizac.fr"
+
+# Conseillère suppléante, citée par la mairie (ne siège pas : absente du Répertoire national des élus)
+suppleante: "Muriel Chancel"
+
+# Délégués de la commune au conseil communautaire du Pays Gentiane
+conseillers_communautaires: "Serge Arnal et Marie Robert"
+
+# Les six commissions du conseil municipal
+commissions:
+  - "Administration générale"
+  - "Finances et appel d'offres"
+  - "Infrastructures"
+  - "Affaires économiques et touristiques"
+  - "Éducation, culture, sports et patrimoine"
+  - "Associations, affaires sociales et environnement"
+
+# Les séances du conseil municipal (la plus récente en haut), d'après les convocations et les
+# procès-verbaux publiés par la mairie. Les points qui concernent une situation individuelle
+# (un agent, un habitant) ne sont pas repris.
+#
+# Modèle :
+#   - date: "AAAA-MM-JJ"
+#     quand: "Vendredi 15 janvier 2027 à 18 h"
+#     ordre_du_jour:
+#       - "Premier point"
+#       - "Deuxième point"
+seances:
+  - date: "2026-12-14"
+    quand: "Lundi 14 décembre 2026 à 19 h"
+    ordre_du_jour:
+      - "Approbation du procès-verbal de la séance du 18 novembre"
+      - "Modification du règlement intérieur de la cantine scolaire"
+      - "Projet d'extension du régime indemnitaire (RIFSEEP) à l'ensemble des personnels municipaux (présentation, sans vote)"
+      - "Relance de la démarche Espaces naturels sensibles sur le site du bois du Marilhou et mission d'étude pour le futur programme d'actions"
+      - "Autorisation de payer des investissements avant le vote du budget 2027"
+      - "Changement de gestionnaire et de serveur du site internet de la commune"
+      - "Désignation d'un référent « discrimination et lutte contre toutes les violences »"
+      - "Acte de donation de biens mobiliers à la commune par le maire"
+      - "Questions diverses"
+  - date: "2026-11-18"
+    quand: "Mercredi 18 novembre 2026 à 20 h"
+    ordre_du_jour:
+      - "Approbation du procès-verbal de la séance du 23 septembre"
+      - "Tarif 2026 de la redevance « Performance des systèmes d'assainissement collectif »"
+      - "Taux 2027 de la protection sociale complémentaire (prévoyance)"
+      - "Poursuite de l'activité ou dissolution du syndicat de cylindrage du Pays Gentiane"
+      - "Demande de subventions pour la restauration du retable central de l'église Saint-Beauzire"
+      - "Protection de la peinture murale et de la maçonnerie situées derrière le retable"
+      - "Décision modificative du budget 2026"
+      - "Demandes de subventions pour 2027 : toiture de l'ancienne école des garçons ; toiture et plancher du dernier étage de la mairie"
+      - "Conditions de la vente d'herbe sur pied"
+      - "Rachat d'éléments de clôture du haras communal"
+      - "Questions diverses"
+  - date: "2026-09-23"
+    quand: "Mercredi 23 septembre 2026 à 19 h"
+    ordre_du_jour:
+      - "Validation du procès-verbal du 17 juillet"
+      - "Subvention exceptionnelle aux écoles de Trizac, Menet et Valette pour un livre collectif"
+      - "Document unique d'évaluation des risques professionnels"
+      - "Règlement d'attribution des aides sociales facultatives"
+      - "Adoption du plan communal de sauvegarde"
+      - "Prélèvement automatique pour la cantine et la garderie municipale"
+      - "Plan local d'urbanisme intercommunal : mutualisation de la garantie communale"
+      - "Recensement des concessions funéraires à l'état d'abandon"
+      - "Questions diverses"
+  - date: "2026-07-17"
+    quand: "Vendredi 17 juillet 2026 à 10 h"
+    ordre_du_jour:
+      - "Validation du procès-verbal du 5 juin"
+      - "Décision modificative du budget 2026"
+      - "Désignation d'un délégué à la protection des données"
+      - "Avenant à la convention d'occupation du camping municipal"
+      - "Adhésion à « La Suite territoriale », les outils numériques de l'État pour les communes"
+      - "Location du grand appartement du haras en gîte d'étape"
+      - "Mise en service du dispositif de communication communal"
+      - "Cinq itinéraires de petite randonnée d'initiative communale"
+      - "Questions diverses"
