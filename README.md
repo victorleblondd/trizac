@@ -15,13 +15,13 @@ Aucune installation n'est nécessaire.
 ## Sources des contenus
 
 - Les informations publiées par la mairie (relevées les 29 et 30 décembre 2026) : avis, affichage légal, convocations et procès-verbaux du conseil, coordonnées, services de santé, commerces, producteurs, entreprises ; l'annuaire de l'administration Service-Public (fiche modifiée le 27 octobre 2026) : coordonnées et horaires.
-- Le site actuel de la commune (trizac.fr) : services de la mairie, agence postale, bois de chauffage, déchets, commerces et artisans, productions locales, associations, salle polyvalente, sapeurs-pompiers, gîtes communaux, fiches des sept randonnées, géocaching, histoire, légendes, flore et faune, arrêtés de 2023. La devise « Terre vivante, terre de légendes » est celle de la commune (« Trizac, terre vivante & terre de légendes »).
+- Le site actuel de la commune (trizac.fr) : services de la mairie, agence postale, bois de chauffage, déchets, commerces et artisans, productions locales, associations, salle polyvalente, sapeurs-pompiers, gîtes communaux, fiches des sept randonnées, géocaching, histoire, légendes, flore et faune, arrêtés de 2023. La devise « Terre vivante & terre de légendes » est celle de la commune.
 - Le Répertoire national des élus (consulté le 29 décembre 2026) : le conseil municipal élu le 15 mars 2026 et les délégués au conseil communautaire ; la base nationale des intercommunalités (Banatic) : les groupements dont la commune est membre ; le Journal officiel : les associations.
 - L'Insee (population municipale 2025 et recensements depuis 1968), l'API Découpage administratif (superficie), l'IGN (altitudes : 625 à 1 281 m d'après la commune, recoupées avec le modèle numérique de terrain) et Wikipédia (communes voisines, nom occitan).
 - Le ministère de la Culture : église Saint-Beauzire (Mérimée, PA00093706), site de Cotteughes (PA00093705), vitraux, retables et chapelles (base Palissy).
 - Émile Amé, *Dictionnaire topographique du département du Cantal*, 1897, article « Trizac ».
 - Le contrôle sanitaire de l'eau (ministère de la Santé, base Hub'Eau) et VigiEau (sécheresse), consultés le 29 décembre 2026.
-- La communauté de communes du Pays Gentiane (France Services, déchetterie, transport à la demande), la Région Auvergne-Rhône-Alpes (car C33), l'annuaire de l'éducation (école et collège), Service-Public (gendarmerie), Auvergne Numérique (fibre), l'office de tourisme Destination Haut Cantal (bureau de Riom-ès-Montagnes), le camping Le Pioulat (dates d'ouverture) et *Réussir – L'Union du Cantal* (la Fromagerie).
+- La communauté de communes du Pays Gentiane (France Services, déchetterie, transport à la demande), la Région Auvergne-Rhône-Alpes (car C33), l'annuaire de l'éducation (école et collège), Service-Public (gendarmerie), Auvergne Numérique (fibre), l'office de tourisme Destination Haut Cantal (bureau de Riom-ès-Montagnes), le camping Le Pioulat (dates d'ouverture) et *Réussir – Agriculture Massif central* (la Fromagerie).
 
 ## À confirmer avec la mairie
 
@@ -31,11 +31,12 @@ Aucune installation n'est nécessaire.
 - **France Services** : la permanence du troisième vendredi, à l'agence postale, a été annulée en décembre 2026 ; sa reprise en janvier n'était pas annoncée le 29 décembre.
 - **Date d'un avis** : le repas des aînés est daté du 26 novembre, jour où son affiche a été mise en ligne.
 - **Défibrillateurs** : indiquer leur mise en service, prévue en janvier 2027 (`vie-pratique.html`, `#defibrillateurs`).
-- **Église** : XII<sup>e</sup> siècle d'après le ministère de la Culture, fin du XI<sup>e</sup> d'après trizac.fr ; les retables latéraux sont datés de 1738 par trizac.fr, du deuxième quart ou du courant du XVIII<sup>e</sup> siècle par la base Palissy : le site écrit « XVIII<sup>e</sup> siècle ».
+- **Église** : « pour la plus grande partie » du XII<sup>e</sup> siècle d'après le ministère de la Culture, commencée à la fin du XI<sup>e</sup> d'après trizac.fr ; les retables latéraux sont datés de 1738 par trizac.fr, du deuxième quart ou du courant du XVIII<sup>e</sup> siècle par la base Palissy : le site écrit « XVIII<sup>e</sup> siècle ».
 - **Associations** : l'Association trizacoise pour la promotion du Cantal Salers, encore citée par trizac.fr, a été dissoute (Journal officiel du 27 janvier 2026) ; elle ne figure pas ici.
 - **Syndicat de cylindrage** : le conseil du 18 novembre 2026 devait se prononcer sur sa poursuite ou sa dissolution.
+- **Arrêté AR_031_2026** : à l'article 6, le nom de l'application mobile est remplacé par « [de la commune] » ; le reste du texte est repris tel quel.
 - **Commerces, artisans, producteurs** : horaires et téléphones, à faire relire par chacun.
-- **Gîtes communaux et camping** : tarifs et dates 2027.
+- **Gîtes communaux** : tarifs et dates 2027.
 - **Photos** : elles datent de 2011 ; des vues récentes prises par la commune les remplaceraient avantageusement.
 
 ## Ajouter un avis « Infos & Alertes »
